@@ -1,0 +1,120 @@
+.select-chain-container {
+  display: flex;
+  border: 1px solid rgb(222 213 246);
+
+  border-radius: 8px;
+  position: relative;
+}
+
+.dark .select-chain-container {
+  border: 1px solid #221445;
+}
+
+.s-chain-c-modal {
+  top: 100%;
+  margin-top: 24px;
+  border-radius: 8px;
+  padding: 4px;
+  position: absolute;
+  width: 200px;
+
+  background-color: #f7f5fd;
+  border: 1px solid rgba(141, 109, 224, 0.15);
+  box-shadow: 2px 4px 16px rgba(92, 47, 211, 0.05);
+}
+
+.dark .s-chain-c-modal {
+  background-color: rgba(26, 28, 43, 90%);
+  border: 1px solid #ffffff0d;
+  box-shadow: 4px 8px 16px 0 #0a0b1166;
+}
+
+.dark .chain-name-txt {
+  color: #ecf1f0;
+}
+
+.chain-name-txt {
+  color: #333755;
+}
+
+.s-chain-c-modal ul li {
+  display: flex;
+  padding: 6px;
+  /* Reserve border space so hover doesn’t shift siblings (border was 0 → 1px). */
+  border: 1px solid transparent;
+  border-radius: 8px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.s-chain-c-modal ul li:hover,
+.s-chain-c-modal ul li.is-selected:hover {
+  background-color: #efeafb;
+  border-color: #ded5f6;
+}
+
+.dark .s-chain-c-modal ul li:hover,
+.dark .s-chain-c-modal ul li.is-selected:hover {
+  background-color: #1f2133;
+  border-color: #333755;
+}
+
+.s-chain-c-modal ul li.is-selected {
+  background-color: rgba(141, 109, 224, 0.1);
+  border-color: rgba(141, 109, 224, 0.28);
+}
+
+.dark .s-chain-c-modal ul li.is-selected {
+  background-color: rgba(141, 109, 224, 0.14);
+  border-color: rgba(141, 109, 224, 0.35);
+}
+
+.select-chain-container--compact {
+  width: auto;
+  min-width: 0;
+  max-width: none;
+}
+
+.select-chain-trigger-compact {
+  padding: 0;
+}
+
+.select-chain-container--fixed {
+  width: var(--select-chain-width);
+  min-width: var(--select-chain-width);
+  max-width: var(--select-chain-width);
+  overflow: visible;
+}
+
+.select-chain-trigger-chevron {
+  flex-shrink: 0;
+}
+
+.select-chain-container--fixed .s-chain-c-modal {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.select-chain-container--fixed > button {
+  width: 100%;
+}
+
+.select-chain-trigger-label {
+  flex-shrink: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.net-picker-measure {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  visibility: hidden;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.net-picker-measure .chain-name-txt {
+  display: block;
+}

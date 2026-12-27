@@ -1,0 +1,717 @@
+.sw-connect-wallet,
+.sw-btn {
+  display: flex;
+  height: 48px;
+  width: 100%;
+  padding: 16px 13px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  align-self: stretch;
+  border-radius: 12px;
+  font-family: Inter;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 16px; /* 88.889% */
+  letter-spacing: 0.2px;
+  background: rgba(92, 47, 211, 0.15);
+  color: #5c2fd3;
+  border: none;
+}
+
+.dark .sw-connect-wallet,
+.dark .sw-btn {
+  color: #ded5f6;
+  border: 1px solid #0e0720;
+  background: linear-gradient(90deg, rgba(149, 120, 226, 0.16) 0%, rgba(108, 68, 215, 0.24) 100%);
+}
+
+.dark .sw-disabled-btn {
+  background-color: #2e324d !important;
+  color: #5c5f77 !important;
+  pointer-events: none;
+}
+
+.sw-disabled-btn {
+  background-color: #ebebee !important;
+  color: #999baa !important;
+  pointer-events: none;
+}
+
+.sw-refresh-price-btn {
+  display: flex;
+  height: 48px;
+  width: 100%;
+  padding: 16px 13px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 12px;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  color: #5c2fd3;
+  background: transparent;
+  border: 1.5px solid rgba(92, 47, 211, 0.35);
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.sw-refresh-price-btn:hover {
+  background: rgba(92, 47, 211, 0.08);
+  border-color: rgba(92, 47, 211, 0.6);
+}
+
+.dark .sw-refresh-price-btn {
+  color: #c4b0f0;
+  background: transparent;
+  border: 1.5px solid rgba(164, 141, 231, 0.25);
+}
+
+.dark .sw-refresh-price-btn:hover {
+  background: rgba(149, 120, 226, 0.12);
+  border-color: rgba(164, 141, 231, 0.5);
+}
+
+.swap-assets-pos {
+  position: absolute;
+  left: 45%;
+  top: -10px;
+  background-color: #ded5f6;
+  filter: drop-shadow(2px 2px 4px rgba(222, 213, 246, 0.6));
+  border-radius: 30px;
+  padding: 8px;
+}
+
+.swap-assets-pos.animate {
+  animation: pop-spin 0.6s ease-out;
+}
+
+@keyframes pop-spin {
+  0% {
+    transform: rotate(0deg) scale(0.9);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.1);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+.dark .swap-assets-pos {
+  filter: drop-shadow(2.5px 5px 10px rgba(0, 0, 0, 0.2));
+  background:
+    linear-gradient(90deg, rgba(149, 120, 226, 0.16) 0%, rgba(108, 68, 215, 0.24) 100%), #0e0720;
+}
+
+.sw-receiver-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  margin-top: 12px;
+}
+
+.sw-receiver-field label {
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333755;
+}
+
+.dark .sw-receiver-field label {
+  color: #adafbb;
+}
+
+.sw-receiver-input {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 12px;
+  border: 1px solid #ebebee;
+  background: #fff;
+  padding: 12px 14px;
+  font-family: Inter, sans-serif;
+  font-size: 15px;
+  line-height: 1.35;
+  color: #333755;
+  outline: none;
+}
+
+.sw-receiver-input::placeholder {
+  color: #999baa;
+}
+
+.sw-receiver-input:focus {
+  border-color: rgba(92, 47, 211, 0.45);
+  box-shadow: 0 0 0 2px rgba(92, 47, 211, 0.12);
+}
+
+.dark .sw-receiver-input {
+  border-color: #1a1c2b;
+  background: rgba(247, 245, 253, 0.04);
+  color: #ebebee;
+}
+
+.dark .sw-receiver-input::placeholder {
+  color: #5c5f77;
+}
+
+.sw-receiver-input.sw-receiver-input--invalid {
+  border-color: #c45c5c;
+}
+
+.dark .sw-receiver-input.sw-receiver-input--invalid {
+  border-color: #c45c5c;
+}
+
+/* Untrusted token warning modal — sits inside `.db-modal`. Uses an opaque surface so the
+   yellow accent (#F0B42D1A) and supporting text do not blend with the semi-transparent
+   modal shell, and keeps a coherent palette in both themes. */
+.sw-untrusted-modal {
+  width: min(92vw, 420px);
+  box-sizing: border-box;
+  padding: 18px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #ece6fa;
+  box-shadow: 0 12px 32px rgba(45, 28, 110, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: #333755;
+}
+
+.dark .sw-untrusted-modal {
+  background: #161827;
+  border-color: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  color: #ebebee;
+}
+
+.sw-untrusted-modal__header {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.sw-untrusted-modal__header-text {
+  min-width: 0;
+}
+
+.sw-untrusted-modal__title {
+  font-family: Inter, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #333755;
+}
+
+.dark .sw-untrusted-modal__title {
+  color: #f4f5f8;
+}
+
+.sw-untrusted-modal__description {
+  margin-top: 4px;
+  font-family: Inter, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #5c5f77;
+}
+
+.dark .sw-untrusted-modal__description {
+  color: #b7bace;
+}
+
+.sw-untrusted-modal__card {
+  border-radius: 12px;
+  border: 1px solid rgba(178, 34, 52, 0.35);
+  background: rgba(178, 34, 52, 0.08);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dark .sw-untrusted-modal__card {
+  border-color: rgba(227, 66, 93, 0.3);
+  background: #e3425d1a;
+}
+
+.sw-untrusted-modal__card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.sw-untrusted-modal__chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-family: Inter, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  background: rgba(178, 34, 52, 0.16);
+  color: #b22234;
+  border: 1px solid rgba(178, 34, 52, 0.3);
+}
+
+.dark .sw-untrusted-modal__chip {
+  background: rgba(227, 66, 93, 0.16);
+  color: #e3425d;
+  border-color: rgba(227, 66, 93, 0.3);
+}
+
+.sw-untrusted-modal__symbol {
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: #333755;
+}
+
+.dark .sw-untrusted-modal__symbol {
+  color: #f4f5f8;
+}
+
+.sw-untrusted-modal__address-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.sw-untrusted-modal__address-label {
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  color: #5c5f77;
+}
+
+.dark .sw-untrusted-modal__address-label {
+  color: #b7bace;
+}
+
+.sw-untrusted-modal__address-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  color: #5c2fd3;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  padding: 4px 0;
+}
+
+.sw-untrusted-modal__address-btn:hover {
+  color: #3f1aae;
+}
+
+.dark .sw-untrusted-modal__address-btn {
+  color: #c4b0f0;
+}
+
+.dark .sw-untrusted-modal__address-btn:hover {
+  color: #ded5f6;
+}
+
+.sw-untrusted-modal__hint {
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #5c5f77;
+}
+
+.dark .sw-untrusted-modal__hint {
+  color: #b7bace;
+}
+
+.sw-untrusted-modal__actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+@media (max-width: 480px) {
+  .sw-untrusted-modal {
+    padding: 16px;
+  }
+}
+
+/* Inline notice shown when a native sell token is auto-substituted with its wrapped equivalent
+   for a cross-chain swap. Intentionally subtle (informational, not a warning). */
+.sw-autowrap-notice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(92, 47, 211, 0.18);
+  background: rgba(92, 47, 211, 0.06);
+  padding: 9px 10px 9px 12px;
+  font-family: Inter, sans-serif;
+}
+
+.sw-autowrap-notice__icon {
+  flex-shrink: 0;
+  color: #5c2fd3;
+}
+
+.sw-autowrap-notice__text {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 13px;
+  line-height: 1.35;
+  color: #4a3b7a;
+}
+
+.sw-autowrap-notice__undo {
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #5c2fd3;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  padding: 2px 4px;
+}
+
+.sw-autowrap-notice__undo:hover {
+  color: #3f1aae;
+}
+
+.sw-autowrap-notice__dismiss {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  color: #8a7cb8;
+}
+
+.sw-autowrap-notice__dismiss:hover {
+  color: #5c2fd3;
+  background: rgba(92, 47, 211, 0.1);
+}
+
+.dark .sw-autowrap-notice {
+  border-color: rgba(149, 120, 226, 0.28);
+  background: rgba(149, 120, 226, 0.1);
+}
+
+.dark .sw-autowrap-notice__icon {
+  color: #b7a3ee;
+}
+
+.dark .sw-autowrap-notice__text {
+  color: #cfc5ea;
+}
+
+.dark .sw-autowrap-notice__undo {
+  color: #c4b0f0;
+}
+
+.dark .sw-autowrap-notice__undo:hover {
+  color: #ded5f6;
+}
+
+.dark .sw-autowrap-notice__dismiss {
+  color: #9e93c4;
+}
+
+.dark .sw-autowrap-notice__dismiss:hover {
+  color: #ded5f6;
+  background: rgba(149, 120, 226, 0.16);
+}
+
+/* Confirm-screen notice for native cross-chain sell (executionMode: onchain-tx). Unlike the gasless
+   wrapped/intent path, this swap needs one on-chain maker tx, so a source-chain network fee applies. */
+.sw-onchain-tx-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(240, 180, 45, 0.32);
+  background: #f0b42d14;
+  padding: 10px 12px;
+  font-family: Inter, sans-serif;
+}
+
+.sw-onchain-tx-notice__icon {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: #b8860b;
+}
+
+.sw-onchain-tx-notice__text {
+  font-size: 13px;
+  line-height: 1.4;
+  color: #7a5c10;
+}
+
+.dark .sw-onchain-tx-notice {
+  border-color: rgba(240, 180, 45, 0.3);
+  background: rgba(240, 180, 45, 0.08);
+}
+
+.dark .sw-onchain-tx-notice__icon {
+  color: #e9c46a;
+}
+
+.dark .sw-onchain-tx-notice__text {
+  color: #e4ce96;
+}
+
+/* ── Native cross-chain flow visual: NATIVE → WRAPPED → DESTINATION ──────────────
+   Shown on the confirm screen for a native EVM cross-chain sell. Continuous motion
+   (rail shimmer + travelling dot + node pulse) runs on GPU-friendly CSS keyframes;
+   framer-motion only handles the staggered entrance. Caption reuses `cc-rainbow-text`. */
+.ncf-root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 14px 12px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(92, 47, 211, 0.16);
+  background:
+    radial-gradient(120% 100% at 50% 0%, rgba(92, 47, 211, 0.07), rgba(92, 47, 211, 0) 70%),
+    rgba(92, 47, 211, 0.03);
+}
+
+.dark .ncf-root {
+  border-color: rgba(149, 120, 226, 0.24);
+  background:
+    radial-gradient(120% 100% at 50% 0%, rgba(149, 120, 226, 0.12), rgba(149, 120, 226, 0) 70%),
+    rgba(149, 120, 226, 0.05);
+}
+
+.ncf-caption {
+  font-size: 13px;
+  letter-spacing: 0.01em;
+}
+
+.ncf-flow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  max-width: 340px;
+}
+
+/* ── Nodes ── */
+.ncf-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  width: 52px;
+}
+
+.ncf-node__logo-wrap {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  animation: ncf-pulse 2.8s ease-in-out infinite;
+}
+
+.ncf-node__logo-wrap::after {
+  /* soft breathing glow ring behind the logo */
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(92, 47, 211, 0.28), rgba(92, 47, 211, 0) 70%);
+  opacity: 0.6;
+  z-index: -1;
+  animation: ncf-glow 2.8s ease-in-out infinite;
+}
+
+.dark .ncf-node__logo-wrap::after {
+  background: radial-gradient(circle, rgba(149, 120, 226, 0.4), rgba(149, 120, 226, 0) 70%);
+}
+
+.ncf-node__chain {
+  position: absolute;
+  right: -3px;
+  bottom: -3px;
+  display: inline-flex;
+  padding: 1.5px;
+  border-radius: 9999px;
+  background: #f7f5fd;
+  box-shadow: 0 0 0 1.5px #f7f5fd;
+}
+
+.dark .ncf-node__chain {
+  background: #1a1c2b;
+  box-shadow: 0 0 0 1.5px #1a1c2b;
+}
+
+.ncf-node__symbol {
+  font-family: Inter, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  color: #4a3b7a;
+  white-space: nowrap;
+}
+
+.dark .ncf-node__symbol {
+  color: #cfc5ea;
+}
+
+/* ── Arrows ── */
+.ncf-arrow {
+  position: relative;
+  flex: 1 1 auto;
+  height: 36px;
+  min-width: 26px;
+  display: flex;
+  align-items: center;
+  transform-origin: left center;
+}
+
+.ncf-arrow__rail {
+  position: absolute;
+  left: 0;
+  right: 6px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    #ff2d55,
+    #ff9500,
+    #ffcc00,
+    #34c759,
+    #5ac8fa,
+    #007aff,
+    #5856d6,
+    #af52de,
+    #ff2d55
+  );
+  background-size: 300% auto;
+  opacity: 0.5;
+  animation: ncf-rail-shift 6s linear infinite;
+}
+
+.ncf-arrow__dot {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  margin-top: -3.5px;
+  border-radius: 9999px;
+  background: #fff;
+  box-shadow: 0 0 8px 1px rgba(92, 47, 211, 0.55);
+  animation: ncf-travel 1.9s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+}
+
+.dark .ncf-arrow__dot {
+  background: #ede7fb;
+  box-shadow: 0 0 9px 1px rgba(149, 120, 226, 0.7);
+}
+
+.ncf-arrow__head {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-top: 2px solid #8563de;
+  border-right: 2px solid #8563de;
+  transform: rotate(45deg);
+  opacity: 0.8;
+}
+
+.dark .ncf-arrow__head {
+  border-color: #b7a3ee;
+}
+
+.ncf-summary {
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: center;
+  color: #6a5c93;
+}
+
+.dark .ncf-summary {
+  color: #a99fc9;
+}
+
+@keyframes ncf-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes ncf-glow {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
+@keyframes ncf-rail-shift {
+  from {
+    background-position: 0% center;
+  }
+  to {
+    background-position: 300% center;
+  }
+}
+
+@keyframes ncf-travel {
+  0% {
+    left: 2px;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    left: calc(100% - 9px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ncf-node__logo-wrap,
+  .ncf-node__logo-wrap::after,
+  .ncf-arrow__rail,
+  .ncf-arrow__dot {
+    animation: none;
+  }
+}

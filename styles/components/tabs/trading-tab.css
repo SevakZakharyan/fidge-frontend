@@ -1,0 +1,190 @@
+.trading-tab-container {
+  display: flex;
+  padding: 16px;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 10px;
+  align-self: stretch;
+  border-radius: 12px;
+  height: 122px;
+  border: 1px solid #ebebee;
+  background: #efeafb;
+  cursor: pointer;
+}
+
+.dark .trading-tab-container {
+  border-radius: 12px;
+  border: 1px solid #1a1c2b;
+  background: rgba(247, 245, 253, 0.04);
+}
+
+.select-token-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 8px 4px 4px;
+  /* flex-direction: row; */
+  /* gap: 10px; */
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: linear-gradient(90deg, rgba(149, 120, 226, 0.14) 0%, rgba(108, 68, 215, 0.11) 100%);
+  width: max-content;
+  outline: none;
+}
+
+/*    background: linear-gradient(90deg, rgba(149, 120, 226, 0.14) 0%, rgba(108, 68, 215, 0.11) 100%);*/
+
+.st-btn-txt {
+  color: #333755;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.dark .st-btn-txt {
+  color: #f7f5fd;
+}
+
+.ttc-r-section {
+  text-align: right;
+}
+
+/* Presets on the left of the row; Sell/Buy stays on the right (same as before). */
+.ttc-r-top-row {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.ttc-r-top-row .ttc-action-type {
+  flex-shrink: 0;
+}
+
+/* 25% / 50% / Max: left side of top row; visible only while the card is hovered (not focus-within, so they hide when the pointer leaves). */
+.ttc-pct-floating {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  justify-content: flex-start;
+  z-index: 2;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.15s ease,
+    visibility 0.15s ease;
+}
+
+.ttc-pct-floating--action-row {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.trading-tab-container:hover .ttc-pct-floating {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.ttc-pct-btn {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid #ded5f6;
+  background: rgba(255, 255, 255, 0.65);
+  color: #5c2fd3;
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.ttc-pct-btn:hover {
+  background: #f7f5fd;
+  border-color: #c9b8f0;
+}
+
+.dark .ttc-pct-btn {
+  border-color: #333755;
+  background: rgba(36, 39, 59, 0.6);
+  color: #c4b5f5;
+}
+
+.dark .ttc-pct-btn:hover {
+  background: #1f2133;
+  border-color: #4a4f72;
+}
+
+.ttc-usd-approx {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #707388;
+}
+
+.ttc-usd-approx--under-token {
+  position: absolute;
+  left: 5px;
+  top: 100%;
+  margin-top: 15px;
+  text-align: left;
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dark .ttc-usd-approx {
+  color: #858799;
+}
+
+.ttc-action-type span {
+  color: #333755;
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px; /* 114.286% */
+}
+
+.dark .ttc-action-type span {
+  color: #adafbb;
+}
+
+.ttc-amount-input {
+  color: #333755;
+  text-align: right;
+  font-family: Inter;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 54px */
+  width: 90%;
+  background-color: transparent;
+  border: none;
+}
+
+.ttc-amount-input::placeholder {
+  opacity: 0.3;
+}
+
+.dark .ttc-amount-input {
+  color: #efeafb;
+}
+
+.ttc-amount-input:focus {
+  outline: none;
+  box-shadow: none;
+  border-color: transparent;
+}

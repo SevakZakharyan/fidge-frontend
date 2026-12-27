@@ -1,0 +1,455 @@
+{
+  "quickSwap": {
+    "title": "Intercambia en segundos",
+    "subtitle": "Obtén una cotización al instante para cualquier par, sin necesidad de billetera.",
+    "swapCta": "Intercambiar"
+  },
+  "HomeSection1": {
+    "hero": {
+      "title": {
+        "part1": "El Puente Financiero hacia una",
+        "part2": "comercio de criptomonedas sin fricciones"
+      },
+      "description": {
+        "part1": "Intercambia, gana y maximiza tus activos en el",
+        "part2": "puente DeFi multichain más versátil"
+      }
+    }
+  },
+  "HomeSection2": {
+    "optimization": {
+      "prefix": "Logra los",
+      "highlight": "mejores precios",
+      "middle": "optimizando operaciones en cientos de",
+      "dex": "DEX",
+      "suffix": "es en redes diversas"
+    }
+  },
+  "HomeSection3": {
+    "title": "Cambios diarios en precios de criptomonedas"
+  },
+  "HomeSection4": {
+    "heading": "Explorando el futuro del trading",
+    "features": {
+      "lowFees": {
+        "title": "Bajas comisiones, grandes ahorros",
+        "description": "Disfruta operando con una tarifa de plataforma increíblemente baja, lo que te ayuda a conservar más de tus activos mientras maximizas cada intercambio."
+      },
+      "vision": {
+        "title": "Una visión más allá del presente",
+        "description": "Fidge se creó como un único lugar para comparar, intercambiar y mover activos entre muchas redes. Esta demo conserva esa experiencia con datos simulados."
+      },
+      "pioneer": {
+        "title": "Explora con libertad",
+        "description": "Conecta una wallet de demostración, prueba distintas redes y completa swaps de principio a fin. Nunca se usan fondos reales."
+      }
+    }
+  },
+  "HomeSection5": {
+    "heading": {
+      "prefix": "Comercio sin esfuerzo con ",
+      "highlight1": "Herramientas intuitivas",
+      "middle": " y una ",
+      "highlight2": "experiencia fluida"
+    },
+    "features": {
+      "design": {
+        "title": "Diseño elegante y funcional",
+        "description": "Disfruta de una interfaz moderna que combina visuales impresionantes con datos en tiempo real, navegación optimizada e interacciones ultrarrápidas."
+      },
+      "aesthetics": {
+        "title": "Estética preparada para el futuro",
+        "description": "Nuestra plataforma está diseñada para mejorar cada aspecto de tu experiencia de trading, haciéndola tan efectiva como agradable."
+      }
+    },
+    "intuitive": {
+      "title": "Interfaz intuitiva para todos los traders",
+      "description": "Ya seas nuevo en cripto o un trader experimentado, nuestra plataforma está diseñada para que el trading sea simple, eficiente y agradable. Cada función está pensada para facilitar su uso."
+    }
+  },
+  "HomeSection6": {
+    "heading": "Mantente conectado",
+    "contact": "Encuentra Fidge en estos canales."
+  },
+  "settings": {
+    "system": "Sistema",
+    "swap": {
+      "title": "Configuración de intercambio"
+    },
+    "theme": {
+      "title": "Tema"
+    },
+    "language": {
+      "title": "Idioma",
+      "change": "Cambiar idioma"
+    }
+  },
+  "Connect": "Conectar",
+  "wallet": {
+    "smallBtnConnect": "Conectar billetera",
+    "connect": {
+      "title": "Conectar una billetera",
+      "titleLower": "conectar una billetera",
+      "failed": "No se pudo conectar la billetera",
+      "choose": "Elige una billetera para conectar",
+      "couldNotConnect": "No se pudo conectar esa billetera; intenta con otra."
+    },
+    "own": {
+      "on": "En tu billetera"
+    },
+    "accounts": "Cuentas",
+    "overview": "Resumen de la billetera",
+    "totalBalance": "Saldo total",
+    "quickActions": "Acciones rápidas",
+    "viewInExplorer": "Ver en el explorador de bloques",
+    "copyAddress": "Copiar dirección"
+  },
+  "ReviewSwap": {
+    "reconnect": "Por favor vuelve a conectar una billetera",
+    "solanaSignerRequired": "Conecta una cuenta de Solana en tu billetera (o cambia a Solana) para intercambiar desde Solana.",
+    "confirm": "Confirmar intercambio",
+    "networkCost": "Cantidad que pagas a la red blockchain por confirmar esta transacción",
+    "networkFeeApplies": "Se aplica una comisión de red",
+    "receive": {
+      "atLeast": "Recibir al menos"
+    },
+    "tonWalletRequired": "Conecta una wallet TON (por ejemplo, Tonkeeper) para hacer swaps en TON.",
+    "nonTonWalletRequired": "Tu wallet TON no puede firmar este swap. Conecta una wallet EVM o Solana para esta red."
+  },
+  "Buy": "Comprar",
+  "Sell": "Vender",
+  "swapTrading": {
+    "pct25": "25%",
+    "pct50": "50%",
+    "max": "Máx",
+    "usdApprox": "≈ ${value} USD"
+  },
+  "Free": "Gratis",
+  "Swap": "Intercambiar",
+  "SendTab": {
+    "enterAddress": "Ingresa la dirección de la billetera o nombre ENS",
+    "youSend": "Estás enviando",
+    "sendingTransaction": "Enviando transacción...",
+    "invalidAddress": "Introduce una dirección de destinatario válida para esta red.",
+    "evmAddressRequired": "Este token está en una red EVM. Introduce una dirección válida que comience con 0x.",
+    "solanaAddressRequired": "Este token está en Solana. Introduce una dirección de Solana válida.",
+    "metamaskSolanaNotSupported": "El envío de Solana con MetaMask aún no es compatible. Usa WalletConnect para enviar tokens de Solana."
+  },
+  "To": "A",
+  "Send": "Enviar",
+  "Cancel": "Cancelar",
+  "Close": "Cerrar",
+  "Min": "Mín",
+  "select": {
+    "aToken": "Seleccionar un token",
+    "token": "Seleccionar token",
+    "network": "Red",
+    "another": {
+      "chain": "Por favor selecciona otra red"
+    }
+  },
+  "gotIt": "Entendido",
+  "SwapConfirmation": {
+    "status": {
+      "processing": "Procesando transacción",
+      "loading": "Confirma en tu billetera",
+      "submitted": "Transacción enviada",
+      "error": "Transacción fallida"
+    },
+    "messages": {
+      "slippageExceeded": "El precio superó tu tolerancia de slippage. Aumenta el slippage e inténtalo de nuevo.",
+      "expired": "El swap caducó antes de completarse. Inténtalo de nuevo.",
+      "insufficientFunds": "Saldo insuficiente para cubrir el swap y las comisiones de red.",
+      "waiting": "Esperando confirmación de la transacción de aprobación, por favor no cierres esta ventana...",
+      "signing": "Por favor firma la transacción en tu billetera",
+      "broadcasting": "Transmitiendo la transacción a la red...",
+      "requesting": "Solicitando transacción de intercambio",
+      "crossChain": {
+        "success": "Transacción de intercambio cross-chain enviada con éxito, puede tardar un poco en completarse.",
+        "nativeTxNotice": "Este swap requiere una transacción on-chain: se aplica una tarifa de red.",
+        "nativeUnsupported": "La ejecución nativa no está disponible para esta ruta: cambiando al token envuelto."
+      },
+      "rejected": {
+        "rejected": "Transacción rechazada.",
+        "byUser": "La transacción fue rechazada por el usuario",
+        "smallAmount": "El monto del intercambio es demasiado pequeño"
+      },
+      "approval": {
+        "requesting": "Solicitando transacción de aprobación",
+        "confirmed": "Transacción de aprobación confirmada",
+        "failed": "Transacción de aprobación fallida",
+        "rejectedByUser": "La transacción de aprobación fue rechazada por el usuario"
+      }
+    },
+    "network": {
+      "failed": {
+        "add": "No se pudo agregar la red"
+      }
+    },
+    "chain": {
+      "switching": "Cambiando a la red blockchain requerida...",
+      "switched": "Cambio de red realizado con éxito",
+      "cantSwitch": "No se pudo cambiar a la red requerida",
+      "notSupported": "Red no soportada",
+      "rejectedSwitchByUser": "El usuario rechazó la solicitud de cambio de red"
+    },
+    "metamask": {
+      "notInstalled": "MetaMask no está instalado"
+    }
+  },
+  "launch": {
+    "app": "Lanzar aplicación"
+  },
+  "Disconnect": "Desconectar",
+  "network": {
+    "select": "Seleccionar red"
+  },
+  "networks": {
+    "all": "Todas las redes"
+  },
+  "selected": "Seleccionado",
+  "favorites": {
+    "remove": "Eliminar de favoritos",
+    "add": "Agregar a favoritos"
+  },
+  "assetsModal": {
+    "addressCopied": "Dirección copiada"
+  },
+  "NotFoundAssets": {
+    "title": "Criptomoneda no encontrada",
+    "details": "No se encontró coincidencia con tu búsqueda. Inténtalo nuevamente o revisa lo ingresado."
+  },
+  "TransactionDetails": {
+    "maxImpact": {
+      "warning": "Impacto máximo alcanzado: los fondos pueden estar en riesgo"
+    },
+    "maxSlippage": "Deslizamiento máximo",
+    "auto": "Automático",
+    "deadline": "Límite de tiempo de transacción",
+    "receiveAtLeast": "Recibir al menos",
+    "networkCost": {
+      "label": "Costo de red",
+      "tooltip": "Cantidad que pagas a la red blockchain por confirmar esta transacción",
+      "free": "Gratis",
+      "solanaRefundNote": "Incluye un depósito reembolsable de cuenta de Solana, devuelto al completarse el intercambio."
+    }
+  },
+  "Success": "Éxito",
+  "Warning": "Advertencia",
+  "Error": "Error",
+  "Fee": "Comisión",
+  "token": {
+    "search": "Buscar por nombre o dirección"
+  },
+  "NetworkCost": "Costo de red",
+  "Metamask": {
+    "connect": {
+      "failed": "No se pudo conectar con Metamask"
+    }
+  },
+  "Footer": {
+    "about": "Acerca de Fidge",
+    "terms": "Aviso de la demo",
+    "privacy": "Aviso de privacidad",
+    "contact": "Contáctanos",
+    "demo": "Demo de portafolio"
+  },
+  "SEO": {
+    "home": {
+      "title": "Fidge Swap | Swap cripto multicadena y puente DeFi",
+      "description": "Fidge Swap te ayuda a intercambiar tokens entre redes con tarifas competitivas, comisiones bajas y ejecución nativa desde la wallet.",
+      "ogDescription": "Opera cripto con Fidge Swap en las principales cadenas con comisiones bajas y ejecución nativa desde la wallet.",
+      "twitterDescription": "Intercambia tokens en múltiples cadenas con Fidge Swap y ejecución competitiva.",
+      "ariaLabel": "Información de marca de Fidge",
+      "srTitle": "Fidge Swap - Swap cripto multicadena y puente DeFi",
+      "srDescription": "Fidge es una app de intercambio cripto para swaps cross-chain, descubrimiento rápido de rutas y ejecución nativa desde la wallet.",
+      "learnMore": "Más información sobre Fidge"
+    },
+    "about": {
+      "title": "Acerca de Fidge | Fidge Swap",
+      "description": "Conoce Fidge Swap, una plataforma multicadena de swap cripto y puente DeFi enfocada en ejecución nativa desde la wallet e intercambio cross-chain.",
+      "ogDescription": "Fidge Swap es una app DeFi multicadena para swaps de tokens cross-chain con ejecución nativa desde la wallet.",
+      "heading": "Acerca de Fidge",
+      "p1": "Fidge Swap fue un swap cripto multicadena y puente DeFi, desarrollado de forma independiente para intercambiar tokens rápidamente entre redes. Ayudaba a comparar rutas, hacer swaps desde la propia wallet y mover activos con precios transparentes.",
+      "p2": "El servicio ha cerrado. Este sitio conserva la interfaz original como demo interactiva de portafolio, en la que wallets, saldos, precios y transacciones son simulados.",
+      "openSwap": "Abrir Fidge Swap",
+      "backHome": "Volver al inicio"
+    },
+    "trade": {
+      "swapTitle": "Fidge Swap | Intercambio de tokens cross-chain",
+      "swapDescription": "Intercambia cripto entre cadenas con Fidge Swap, compara rutas y ejecuta desde tu wallet conectada.",
+      "sendTitle": "Enviar cripto | Fidge Swap",
+      "sendDescription": "Envía tokens con Fidge usando un flujo de transferencia nativo de wallet y datos de balance claros."
+    }
+  },
+  "Insufficient": "Insufficient",
+  "insufficientFunds": "Fondos insuficientes",
+  "balance": "saldo",
+  "wentWrong": "Algo salió mal. Por favor, inténtalo de nuevo más tarde.",
+  "enterValidAmount": "Por favor, introduzca una cantidad válida",
+  "selectToken": "Por favor, seleccione un token",
+  "transactionFailed": "Transacción fallida",
+  "transactionRejected": "Transacción rechazada.",
+  "NoAssetsFound": "No se encontraron activos",
+  "WalletNoAssets": "Tu billetera aún no contiene activos",
+  "NoHistory": "Sin historial de transacciones",
+  "HistoryInfo": "Tus transacciones aparecerán aquí una vez que comiences a operar",
+  "Assets": "Activos",
+  "History": "Historial",
+  "Received": "Recibido",
+  "Sent": "Enviado",
+  "Swapped": "Intercambiado",
+  "crossChainLabel": "Cross-chain",
+  "crossChainTooltip": "Este es un intercambio entre cadenas. La ejecución puede tardar después del envío. En caso de fallo, los fondos se devuelven a la dirección de origen.",
+  "crossChainReceiverLabel": "Dirección del receptor",
+  "crossChainReceiverPlaceholderEvm": "Introduce la dirección EVM (0x…)",
+  "crossChainReceiverPlaceholderSolana": "Introduce la dirección de Solana",
+  "crossChainNativeNotAllowed": "Los swaps entre cadenas no pueden usar monedas nativas en la venta. Elige el token envuelto (p. ej. WPOL) o una sola red.",
+  "crossChainNativeSrcToast": "Las monedas nativas no se admiten como token de venta en swaps entre cadenas. Elige un token envuelto, como WETH o WPOL, u otro token en la misma cadena.",
+  "nativeFlow": {
+    "caption": "Envuelto automáticamente para cross-chain",
+    "route": "{from} → {wrapped} → {to} en {chain}"
+  },
+  "autoWrapNotice": "Usando {symbol} para este swap entre cadenas",
+  "autoWrapUndo": "Deshacer",
+  "autoWrapDismiss": "Cerrar",
+  "tokenNotSupported": "Selecciona otro token: este no está disponible en este momento.",
+  "quoteEstimationError": "No se pudo estimar una cotización para este par. Prueba con otro token o monto.",
+  "classicSwapNotSupportedOnSolana": "Los swaps clásicos no son compatibles con Solana. Usa un swap entre cadenas en su lugar.",
+  "evmSolanaCrossChainDisabled": "Los swaps cross-chain entre Ethereum ↔ Solana no están disponibles temporalmente. Vuelve a intentarlo más tarde.",
+  "crossChainPairUnavailable": "Este par no está disponible: los intercambios entre cadenas solo se admiten entre redes EVM.",
+  "crossChainPairUnavailableShort": "No disponible para este par",
+  "untrustedTokenModalTitle": "Untrusted token warning",
+  "untrustedTokenModalDescription": "This token is outside the curated whitelist. Continue only if you trust the contract.",
+  "untrustedTokenAddressLabel": "Token address",
+  "untrustedTokenHint": "Use the address above to verify the token contract in a trusted block explorer before confirming the swap.",
+  "untrustedTokenSelectAnother": "Select Another",
+  "untrustedTokenContinue": "Continue Anyway",
+  "sourceToken": "source",
+  "destinationToken": "destination",
+  "refreshPrice": "Actualizar precio",
+  "swapGuide": {
+    "skipTour": "Omitir tour",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "continue": "Continuar →",
+    "getStarted": "Comenzar",
+    "steps": {
+      "welcome": {
+        "title": "Bienvenido a Fidge",
+        "body": "Hagamos un recorrido rápido para que puedas empezar a intercambiar en segundos. Puedes omitirlo en cualquier momento."
+      },
+      "network": {
+        "title": "Seleccionar red",
+        "body": "Filtra tokens por blockchain. \"Todas las redes\" muestra activos en todas las cadenas compatibles, ideal para swaps entre cadenas."
+      },
+      "tabs": {
+        "title": "Swap y Enviar",
+        "body": "Usa Swap para intercambiar tokens al mejor precio, o cambia a Enviar para transferir activos a cualquier dirección de wallet."
+      },
+      "sellToken": {
+        "title": "Elige un token para vender",
+        "body": "Toca el botón de token para abrir la lista de activos. Puedes buscar por nombre, símbolo o pegar una dirección de contrato.",
+        "hint": "Toca el botón de token para probarlo"
+      },
+      "amount": {
+        "title": "Ingresa el monto",
+        "body": "Escribe el monto que quieres vender. Si tu wallet está conectada, también verás atajos como 25%, 50%, Máx.",
+        "hint": "Toca el campo de monto e ingresa un valor"
+      },
+      "flip": {
+        "title": "Invertir el par",
+        "body": "Un toque para invertir instantáneamente los tokens de venta y compra."
+      },
+      "buyToken": {
+        "title": "Elige un token para recibir",
+        "body": "Selecciona el token que deseas recibir. Te mostraremos el mejor monto posible para tu swap.",
+        "hint": "Toca el botón de token para elegir"
+      },
+      "settings": {
+        "title": "Configuración de swap",
+        "body": "Si es necesario, puedes ajustar opcionalmente la tolerancia al deslizamiento y el límite de tiempo — la mayoría puede dejar los valores predeterminados."
+      },
+      "wallet": {
+        "title": "Conecta tu wallet",
+        "body": "Toca el botón para vincular MetaMask, WalletConnect, Coinbase o Tonkeeper. Una vez conectado, el botón de Swap aparecerá aquí."
+      }
+    },
+    "tokenModal": {
+      "nextTip": "Siguiente consejo",
+      "gotIt": "Entendido — ahora elige un token",
+      "steps": {
+        "filterNetwork": {
+          "title": "Filtrar por red",
+          "body": "Usa las pestañas de cadena para filtrar tokens por blockchain — Ethereum, Solana, BSC y más.",
+          "cueLabel": "El selector de cadena está justo abajo"
+        },
+        "search": {
+          "title": "Buscar cualquier token",
+          "body": "Escribe un nombre, símbolo o pega una dirección de contrato para encontrar lo que necesitas.",
+          "cueLabel": "La barra de búsqueda está justo abajo"
+        },
+        "select": {
+          "title": "Selecciona un token",
+          "body": "Toca cualquier token de la lista para elegirlo. Desplázate hacia abajo para ver más opciones.",
+          "cueLabel": "La lista de tokens está abajo"
+        }
+      }
+    }
+  },
+  "nav": {
+    "home": "Inicio",
+    "swap": "Intercambiar",
+    "send": "Enviar",
+    "blog": "Blog",
+    "about": "Acerca de",
+    "homeDesc": "Tu punto de partida",
+    "swapDesc": "Intercambia al mejor precio",
+    "sendDesc": "Transfiere a cualquier cartera",
+    "blogDesc": "Noticias e ideas",
+    "aboutDesc": "Conoce Fidge"
+  },
+  "SwapStatusIndicator": {
+    "title": "Intercambios",
+    "chip": {
+      "pending": "Intercambiando",
+      "done": "Intercambio completado",
+      "failed": "Problema de intercambio"
+    },
+    "status": {
+      "pending": "Pendiente",
+      "completed": "Completado",
+      "failed": "Fallido",
+      "expired": "Expirado",
+      "refunded": "Reembolsado",
+      "unknown": "Sin confirmar"
+    },
+    "crossChain": "Entre cadenas",
+    "viewTx": "Ver tx",
+    "viewSettlement": "Ver liquidación",
+    "dismiss": "Descartar",
+    "clearAll": "Limpiar",
+    "collapse": "Contraer",
+    "reassurance": "Puedes mantener esta pestaña abierta: el seguimiento continúa y es seguro actualizar."
+  },
+  "Demo": {
+    "badge": "Modo demo",
+    "title": "Esta es una demo de portafolio",
+    "description": "Todas las wallets, saldos, precios y transacciones son simulados. Nada se envía a una blockchain.",
+    "reset": "Restablecer datos de la demo",
+    "resetHint": "Restaura los saldos iniciales, borra tu actividad y desconecta la wallet de demostración.",
+    "disclaimer": "Leer el aviso",
+    "wallet": {
+      "label": "Wallet de demostración",
+      "approveToken": "¿Permitir que Fidge use tus {symbol}?",
+      "swap": "¿Cambiar {from} por {to}?",
+      "send": "¿Enviar {amount} a {recipient}?",
+      "network": "en {network}",
+      "note": "Solicitud simulada. No interviene ninguna wallet ni fondos reales.",
+      "approve": "Aprobar",
+      "reject": "Rechazar"
+    }
+  },
+  "tonSameChainOnly": "Los swaps de TON solo funcionan dentro de la red TON: ambos tokens deben estar en TON.",
+  "tonCrossChainRemovedToast": "TON no admite swaps entre cadenas. Se quitó el token TON; elige un token de la misma red."
+}

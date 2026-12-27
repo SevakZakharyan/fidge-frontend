@@ -1,0 +1,70 @@
+/* Landing quick-swap widget: a compact, pre-connect price-quote card that hands the selected pair +
+   amount to the dedicated /swap page. Mirrors the swap card's width and the app's light/dark theming. */
+
+.qsw-card {
+  width: 100%;
+  max-width: 458px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid #ece7f8;
+  box-shadow: 0 18px 48px -24px rgba(37, 19, 84, 0.35);
+}
+
+.dark .qsw-card {
+  background: rgba(20, 12, 43, 0.72);
+  border: 1px solid #241645;
+  box-shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(8px);
+}
+
+.qsw-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 2px 2px 4px;
+}
+
+.qsw-title {
+  font-family: Inter, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #251354;
+}
+
+.dark .qsw-title {
+  color: #efeafb;
+}
+
+.qsw-subtitle {
+  font-family: Inter, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #6b6a7d;
+}
+
+.dark .qsw-subtitle {
+  color: #9c93bd;
+}
+
+/* Reuses the swap page's `.sw-btn` look; this only adds the disabled affordance + full-width layout. */
+.qsw-cta {
+  width: 100%;
+}
+
+.qsw-cta:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+@media (max-width: 1024px) {
+  .qsw-card {
+    max-width: 100%;
+  }
+}

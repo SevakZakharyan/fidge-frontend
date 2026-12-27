@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 32 32" style="enable-background:new 0 0 32 32;" xml:space="preserve">
+<g>
+	<defs>
+		<path id="SVGID_3_" d="M31.99,7.82L31.99,7.82L32,7.81l-5.36-5.36l-5.37,5.37H7.82L16,16l7.81,0L31.99,7.82z M0.01,24.18
+			L0.01,24.18L0,24.19l5.36,5.36l5.37-5.37h5.73l0,0l0,0h7.72L16,16l-7.81,0L0.01,24.18z"/>
+	</defs>
+	<use xlink:href="#SVGID_3_" style="overflow:visible; fill:#292C44;"/>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_3_" style="overflow:visible;"/>
+	</clipPath>
+</g>
+</svg>

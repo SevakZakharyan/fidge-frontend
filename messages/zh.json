@@ -1,0 +1,455 @@
+{
+  "quickSwap": {
+    "title": "秒速兑换",
+    "subtitle": "无需钱包，即可获取任意交易对的即时报价。",
+    "swapCta": "兑换"
+  },
+  "HomeSection1": {
+    "hero": {
+      "title": {
+        "part1": "通往无缝交易的金融桥梁",
+        "part2": "加密交易入口"
+      },
+      "description": {
+        "part1": "在最强大的多链 DeFi 桥上进行兑换、赚取并最大化您的资产",
+        "part2": ""
+      }
+    }
+  },
+  "HomeSection2": {
+    "optimization": {
+      "prefix": "通过优化在数百个",
+      "highlight": "最佳价格",
+      "middle": "的交易，获得",
+      "dex": "DEX",
+      "suffix": "跨多个网络"
+    }
+  },
+  "HomeSection3": {
+    "title": "每日加密价格变动"
+  },
+  "HomeSection4": {
+    "heading": "探索交易的未来",
+    "features": {
+      "lowFees": {
+        "title": "低手续费，大节省",
+        "description": "享受极低的平台手续费，助您保留更多资产，并最大化每一次交换的收益。"
+      },
+      "vision": {
+        "title": "超越今天的愿景",
+        "description": "Fidge 的设计初衷是在一个地方比较、兑换并跨多个网络转移资产。本演示使用模拟数据保留了这一体验。"
+      },
+      "pioneer": {
+        "title": "自由探索",
+        "description": "连接演示钱包，尝试不同网络，并完整体验兑换流程。全程不涉及真实资金。"
+      }
+    }
+  },
+  "HomeSection5": {
+    "heading": {
+      "prefix": "轻松交易，配合 ",
+      "highlight1": "直观工具",
+      "middle": " 与 ",
+      "highlight2": "无缝体验"
+    },
+    "features": {
+      "design": {
+        "title": "时尚且实用的设计",
+        "description": "享受结合实时数据、流畅导航和极速交互的现代界面。"
+      },
+      "aesthetics": {
+        "title": "面向未来的美学设计",
+        "description": "我们致力于优化每一步交易体验，使其高效且愉悦。"
+      }
+    },
+    "intuitive": {
+      "title": "面向所有交易者的直观界面",
+      "description": "无论您是新手还是老手，我们的平台都旨在让交易变得简单、高效和愉快。"
+    }
+  },
+  "HomeSection6": {
+    "heading": "保持联系",
+    "contact": "在以下渠道找到 Fidge。"
+  },
+  "settings": {
+    "system": "系统",
+    "swap": {
+      "title": "交换设置"
+    },
+    "theme": {
+      "title": "主题"
+    },
+    "language": {
+      "title": "语言",
+      "change": "更改语言"
+    }
+  },
+  "Connect": "连接",
+  "wallet": {
+    "smallBtnConnect": "连接钱包",
+    "connect": {
+      "title": "连接钱包",
+      "titleLower": "连接钱包",
+      "failed": "连接钱包失败",
+      "choose": "选择要连接的钱包",
+      "couldNotConnect": "无法连接该钱包，请尝试其他钱包。"
+    },
+    "own": {
+      "on": "在您的钱包中"
+    },
+    "accounts": "账户",
+    "overview": "钱包概览",
+    "totalBalance": "总余额",
+    "quickActions": "快捷操作",
+    "viewInExplorer": "在区块链浏览器中查看",
+    "copyAddress": "复制地址"
+  },
+  "ReviewSwap": {
+    "reconnect": "请重新连接钱包",
+    "solanaSignerRequired": "请在钱包中连接 Solana 账户（或切换到 Solana），以便从 Solana 进行兑换。",
+    "confirm": "确认交换",
+    "networkCost": "您为确认此交易而支付给区块链网络的费用",
+    "networkFeeApplies": "需支付网络费用",
+    "receive": {
+      "atLeast": "至少接收"
+    },
+    "tonWalletRequired": "请连接 TON 钱包（例如 Tonkeeper）以在 TON 上兑换。",
+    "nonTonWalletRequired": "您的 TON 钱包无法签署此兑换。请为该网络连接 EVM 或 Solana 钱包。"
+  },
+  "Buy": "买入",
+  "Sell": "卖出",
+  "swapTrading": {
+    "pct25": "25%",
+    "pct50": "50%",
+    "max": "最大",
+    "usdApprox": "≈ ${value} 美元"
+  },
+  "Free": "免费",
+  "Swap": "交换",
+  "SendTab": {
+    "enterAddress": "输入钱包地址或 ENS 名称",
+    "youSend": "您发送的内容",
+    "sendingTransaction": "正在发送交易",
+    "invalidAddress": "请输入适用于该网络的有效收款地址。",
+    "evmAddressRequired": "该代币在 EVM 网络上。请输入以 0x 开头的有效地址。",
+    "solanaAddressRequired": "该代币在 Solana 网络上。请输入有效的 Solana 地址。",
+    "metamaskSolanaNotSupported": "暂不支持通过 MetaMask 发送 Solana。请使用 WalletConnect 发送 Solana 代币。"
+  },
+  "To": "至",
+  "Send": "发送",
+  "Cancel": "取消",
+  "Close": "关闭",
+  "Min": "最小",
+  "select": {
+    "aToken": "选择一个代币",
+    "token": "选择代币",
+    "network": "网络",
+    "another": {
+      "chain": "请选择另一个链"
+    }
+  },
+  "gotIt": "明白了",
+  "SwapConfirmation": {
+    "status": {
+      "processing": "交易处理中",
+      "loading": "请在钱包中确认",
+      "submitted": "交易已提交",
+      "error": "交易失败"
+    },
+    "messages": {
+      "slippageExceeded": "价格波动超出了您的滑点容忍度。请提高滑点后重试。",
+      "expired": "兑换在完成前已过期，请重试。",
+      "insufficientFunds": "余额不足以支付兑换和网络费用。",
+      "waiting": "正在等待授权交易确认，请不要关闭窗口...",
+      "signing": "请在钱包中签署交易",
+      "broadcasting": "正在广播交易到网络...",
+      "requesting": "请求交换交易",
+      "crossChain": {
+        "success": "跨链交换交易已成功提交，可能需要一些时间来完成。",
+        "nativeTxNotice": "此兑换需要一笔链上交易——将收取网络费用。",
+        "nativeUnsupported": "此路由不支持原生执行——正在切换到封装代币。"
+      },
+      "rejected": {
+        "rejected": "交易已被拒绝。",
+        "byUser": "用户拒绝了交易",
+        "smallAmount": "交换金额太小"
+      },
+      "approval": {
+        "requesting": "请求批准交易",
+        "confirmed": "授权交易已确认",
+        "failed": "授权交易失败",
+        "rejectedByUser": "用户拒绝了授权交易"
+      }
+    },
+    "network": {
+      "failed": {
+        "add": "添加网络失败"
+      }
+    },
+    "chain": {
+      "switching": "正在切换到所需网络...",
+      "switched": "成功切换至所需网络",
+      "cantSwitch": "切换网络失败",
+      "notSupported": "不支持的链",
+      "rejectedSwitchByUser": "用户拒绝了切换请求"
+    },
+    "metamask": {
+      "notInstalled": "未安装 MetaMask"
+    }
+  },
+  "launch": {
+    "app": "启动应用"
+  },
+  "Disconnect": "断开连接",
+  "network": {
+    "select": "选择网络"
+  },
+  "networks": {
+    "all": "所有网络"
+  },
+  "selected": "已选择",
+  "favorites": {
+    "remove": "从收藏中移除",
+    "add": "添加到收藏"
+  },
+  "assetsModal": {
+    "addressCopied": "地址已复制"
+  },
+  "NotFoundAssets": {
+    "title": "未找到加密货币",
+    "details": "没有符合您的搜索。请重试或检查输入内容。"
+  },
+  "TransactionDetails": {
+    "maxImpact": {
+      "warning": "已达最大滑点：资金可能面临风险"
+    },
+    "maxSlippage": "最大滑点",
+    "auto": "自动",
+    "deadline": "交易截止时间",
+    "receiveAtLeast": "至少接收",
+    "networkCost": {
+      "label": "网络费用",
+      "tooltip": "您为确认此交易而支付的区块链费用",
+      "free": "免费",
+      "solanaRefundNote": "包含可退还的 Solana 账户押金，兑换完成后返还。"
+    }
+  },
+  "Success": "成功",
+  "Warning": "警告",
+  "Error": "错误",
+  "Fee": "费用",
+  "token": {
+    "search": "按名称或地址搜索"
+  },
+  "NetworkCost": "网络费用",
+  "Metamask": {
+    "connect": {
+      "failed": "连接 MetaMask 失败"
+    }
+  },
+  "Footer": {
+    "about": "关于 Fidge",
+    "terms": "演示声明",
+    "privacy": "隐私说明",
+    "contact": "联系我们",
+    "demo": "作品集演示"
+  },
+  "SEO": {
+    "home": {
+      "title": "Fidge Swap | 多链加密兑换与 DeFi 桥",
+      "description": "Fidge Swap 帮助你在不同网络间兑换代币，提供有竞争力的价格、低费用和钱包原生执行。",
+      "ogDescription": "使用 Fidge Swap 在主流链上进行加密交易，享受低费用与钱包原生执行。",
+      "twitterDescription": "使用 Fidge Swap 在多条链上兑换代币并获得更优执行。",
+      "ariaLabel": "Fidge 品牌信息",
+      "srTitle": "Fidge Swap - 多链加密兑换与 DeFi 桥",
+      "srDescription": "Fidge 是一款加密兑换应用，支持跨链代币兑换、快速路由发现和钱包原生执行。",
+      "learnMore": "了解更多关于 Fidge"
+    },
+    "about": {
+      "title": "关于 Fidge | Fidge Swap",
+      "description": "了解 Fidge Swap：一个专注于钱包原生执行与跨链代币兑换的多链加密兑换与 DeFi 桥平台。",
+      "ogDescription": "Fidge Swap 是一款多链 DeFi 应用，支持跨链代币兑换与钱包原生执行。",
+      "heading": "关于 Fidge",
+      "p1": "Fidge Swap 曾是一个独立开发的多链加密兑换与 DeFi 桥平台，用于跨网络快速兑换代币。它帮助用户比较路由、从自己的钱包完成兑换，并以透明的价格转移资产。",
+      "p2": "该服务已关闭。本网站将原有界面保留为互动作品集演示，其中的钱包、余额、价格和交易均为模拟。",
+      "openSwap": "打开 Fidge Swap",
+      "backHome": "返回首页"
+    },
+    "trade": {
+      "swapTitle": "Fidge Swap | 跨链代币兑换",
+      "swapDescription": "使用 Fidge Swap 在不同链之间兑换加密资产，比较路由，并从已连接钱包执行。",
+      "sendTitle": "发送加密资产 | Fidge Swap",
+      "sendDescription": "使用 Fidge 通过钱包原生转账流程发送代币，并获取清晰的余额信息。"
+    }
+  },
+  "Insufficient": "余额不足",
+  "insufficientFunds": "资金不足",
+  "balance": "余额",
+  "wentWrong": "出现错误。请稍后再试。",
+  "enterValidAmount": "请输入有效金额",
+  "selectToken": "请选择代币",
+  "transactionFailed": "交易失败",
+  "transactionRejected": "交易已被拒绝。",
+  "NoAssetsFound": "未找到资产",
+  "WalletNoAssets": "您的钱包尚未包含任何资产",
+  "NoHistory": "没有交易记录",
+  "HistoryInfo": "开始交易后，您的交易将显示在此处",
+  "Assets": "资产",
+  "History": "历史记录",
+  "Received": "已接收",
+  "Sent": "已发送",
+  "Swapped": "已兑换",
+  "crossChainLabel": "跨链",
+  "crossChainTooltip": "这是一笔跨链兑换。提交后执行可能需要一些时间。如果交易失败，资金将退回到原始钱包地址。",
+  "crossChainReceiverLabel": "收款地址",
+  "crossChainReceiverPlaceholderEvm": "输入 EVM 地址（0x…）",
+  "crossChainReceiverPlaceholderSolana": "输入 Solana 地址",
+  "crossChainNativeNotAllowed": "跨链兑换不能在卖出侧使用原生币。请选择包装代币（如 WPOL）或仅在同一网络交易。",
+  "crossChainNativeSrcToast": "跨链兑换不支持将网络原生币作为卖出代币。请选择包装代币（如 WETH 或 WPOL），或在同一链上选择其他代币。",
+  "nativeFlow": {
+    "caption": "跨链自动封装",
+    "route": "{from} → {wrapped} → {to}（{chain}）"
+  },
+  "autoWrapNotice": "此跨链兑换将使用 {symbol}",
+  "autoWrapUndo": "撤销",
+  "autoWrapDismiss": "关闭",
+  "tokenNotSupported": "请选择其他代币 — 该代币当前不可用。",
+  "quoteEstimationError": "无法估算该交易对的报价。请尝试其他代币或金额。",
+  "classicSwapNotSupportedOnSolana": "Solana 不支持经典兑换，请改用跨链兑换。",
+  "evmSolanaCrossChainDisabled": "以太坊 ↔ Solana 跨链兑换暂时不可用，请稍后再试。",
+  "crossChainPairUnavailable": "该交易对不可用——跨链兑换仅支持在 EVM 网络之间进行。",
+  "crossChainPairUnavailableShort": "此交易对不可用",
+  "untrustedTokenModalTitle": "Untrusted token warning",
+  "untrustedTokenModalDescription": "This token is outside the curated whitelist. Continue only if you trust the contract.",
+  "untrustedTokenAddressLabel": "Token address",
+  "untrustedTokenHint": "Use the address above to verify the token contract in a trusted block explorer before confirming the swap.",
+  "untrustedTokenSelectAnother": "Select Another",
+  "untrustedTokenContinue": "Continue Anyway",
+  "sourceToken": "source",
+  "destinationToken": "destination",
+  "refreshPrice": "刷新价格",
+  "swapGuide": {
+    "skipTour": "跳过引导",
+    "back": "返回",
+    "next": "下一步",
+    "continue": "继续 →",
+    "getStarted": "开始",
+    "steps": {
+      "welcome": {
+        "title": "欢迎来到 Fidge",
+        "body": "让我们快速浏览一下，帮您在几秒内开始兑换。您可以随时跳过。"
+      },
+      "network": {
+        "title": "选择网络",
+        "body": "按区块链筛选代币。「所有网络」显示所有支持链上的资产，非常适合跨链兑换。"
+      },
+      "tabs": {
+        "title": "兑换与发送",
+        "body": "使用兑换以最优价格交换代币，或切换到发送将资产转账至任何钱包地址。"
+      },
+      "sellToken": {
+        "title": "选择出售代币",
+        "body": "点击代币按钮打开资产列表，可按名称、代号搜索或粘贴合约地址。",
+        "hint": "点击下方代币按钮试试看"
+      },
+      "amount": {
+        "title": "输入金额",
+        "body": "输入您要出售的金额。连接钱包后，还会显示 25%、50%、最大等快捷按钮。",
+        "hint": "点击金额输入框并输入数值"
+      },
+      "flip": {
+        "title": "反转交易对",
+        "body": "一键即可立即反转买卖代币。"
+      },
+      "buyToken": {
+        "title": "选择接收代币",
+        "body": "选择您想接收的代币，我们将为您的兑换显示最优金额。",
+        "hint": "点击代币按钮进行选择"
+      },
+      "settings": {
+        "title": "兑换设置",
+        "body": "如有需要，您可以在此选择性调整滑点容差和交易截止时间，大多数用户可使用默认值。"
+      },
+      "wallet": {
+        "title": "连接钱包",
+        "body": "点击按钮连接 MetaMask、WalletConnect、Coinbase 或 Tonkeeper。连接后，兑换按钮将显示在此处。"
+      }
+    },
+    "tokenModal": {
+      "nextTip": "下一条提示",
+      "gotIt": "明白了 — 选择代币",
+      "steps": {
+        "filterNetwork": {
+          "title": "按网络筛选",
+          "body": "使用链标签按区块链筛选代币——以太坊、Solana、BSC 等。",
+          "cueLabel": "链切换器在下方"
+        },
+        "search": {
+          "title": "搜索任意代币",
+          "body": "输入名称、代号或粘贴合约地址，精准找到所需代币。",
+          "cueLabel": "搜索栏在下方"
+        },
+        "select": {
+          "title": "选择代币",
+          "body": "点击列表中的任意代币选择它，向下滚动查看更多选项。",
+          "cueLabel": "代币列表在下方"
+        }
+      }
+    }
+  },
+  "nav": {
+    "home": "首页",
+    "swap": "兑换",
+    "send": "发送",
+    "blog": "博客",
+    "about": "关于",
+    "homeDesc": "您的起点",
+    "swapDesc": "以最优汇率兑换",
+    "sendDesc": "转账到任意钱包",
+    "blogDesc": "新闻与洞察",
+    "aboutDesc": "了解 Fidge"
+  },
+  "SwapStatusIndicator": {
+    "title": "兑换",
+    "chip": {
+      "pending": "兑换中",
+      "done": "兑换完成",
+      "failed": "兑换出现问题"
+    },
+    "status": {
+      "pending": "处理中",
+      "completed": "已完成",
+      "failed": "失败",
+      "expired": "已过期",
+      "refunded": "已退款",
+      "unknown": "未确认"
+    },
+    "crossChain": "跨链",
+    "viewTx": "查看交易",
+    "viewSettlement": "查看结算",
+    "dismiss": "忽略",
+    "clearAll": "清除",
+    "collapse": "收起",
+    "reassurance": "你可以让此标签页保持打开——追踪会继续，刷新页面也很安全。"
+  },
+  "Demo": {
+    "badge": "演示模式",
+    "title": "这是作品集演示",
+    "description": "所有钱包、余额、价格和交易均为模拟，不会向区块链发送任何内容。",
+    "reset": "重置演示数据",
+    "resetHint": "恢复初始余额，清除您的操作记录，并断开演示钱包。",
+    "disclaimer": "阅读声明",
+    "wallet": {
+      "label": "演示钱包",
+      "approveToken": "允许 Fidge 使用您的 {symbol}？",
+      "swap": "将 {from} 兑换为 {to}？",
+      "send": "向 {recipient} 发送 {amount}？",
+      "network": "网络：{network}",
+      "note": "模拟请求，不涉及真实钱包或资金。",
+      "approve": "批准",
+      "reject": "拒绝"
+    }
+  },
+  "tonSameChainOnly": "TON 兑换仅支持在 TON 网络内进行，两种代币都必须在 TON 上。",
+  "tonCrossChainRemovedToast": "TON 不支持跨链兑换。已移除 TON 代币，请选择同一网络上的代币。"
+}

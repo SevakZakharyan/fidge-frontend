@@ -1,0 +1,54 @@
+.footer-container {
+  background: rgba(231, 224, 248, 0.2);
+  backdrop-filter: blur(24px);
+}
+
+.dark .footer-container {
+  background: rgba(19, 2, 32, 0.4);
+  border-top: 1px solid #1c0e3f;
+}
+
+.fl-links {
+  color: #474b66;
+  font-family: Inter;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.dark .fl-links {
+  color: #ded5f6;
+}
+
+.fmedia-link {
+  padding: 8px;
+}
+
+.fmedia-link:hover svg path {
+  fill: #5c2fd3;
+}
+
+.dark .fmedia-link:hover {
+  border-radius: 8px;
+  background: rgba(37, 19, 84, 0.3);
+}
+
+.fmedia-link:hover {
+  border-radius: 8px;
+  background: #e7e0f8;
+}
+
+.fmedia-links-section svg path {
+  fill: #5c2fd3;
+}
+
+.dark .fmedia-links-section svg path {
+  fill: white;
+}
+
+@media (max-width: 640px) {
+  .fmedia-links-section svg path {
+    fill: #5c2fd3;
+  }
+}

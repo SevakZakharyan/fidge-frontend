@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --dark-bg-gradient: 90deg, #0f031a 0%, #090515 100%;
+  --light-bg-gradient: 90deg, #f7f5fd 0%, #fff 100%;
+  --light-bg: #fff;
+  --link-color: #ded5f6;
+  --txt-white: #ebebee;
+  --txt-black: #333755;
+  --txt-gray-dark: #999baa;
+  --txt-gray-light: #5c5f77;
+  --font-inter: "Inter", sans-serif;
+}
+
+html {
+  height: 100%;
+}
+
+[data-theme="light"] {
+  --link-color: black;
+}
+
+.dark-bg {
+  background: -webkit-linear-gradient(var(--dark-bg-gradient));
+  background: -moz-linear-gradient(var(--dark-bg-gradient));
+  background: -o-linear-gradient(var(--dark-bg-gradient));
+  background: linear-gradient(var(--dark-bg-gradient));
+}
+
+.light-bg {
+  background: -webkit-linear-gradient(var(--light-bg-gradient));
+  background: -moz-linear-gradient(var(--light-bg-gradient));
+  background: -o-linear-gradient(var(--light-bg-gradient));
+  background: linear-gradient(var(--light-bg-gradient));
+}
+
+body {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  @apply light-bg;
+}
+
+.dark body {
+  @apply dark-bg;
+}
+
+main {
+  flex: 1;
+}
+
+/* Keep touch scrolling inside the list — don't chain to (and scroll/bounce) the page behind it,
+   and enable momentum scrolling on iOS. Applies on Android Chrome and iOS Safari alike. */
+.scroll-style-1 {
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.scroll-style-1::-webkit-scrollbar {
+  width: 4px;
+  border-radius: 18px;
+}
+
+/* Scrollbar background */
+.scroll-style-1::-webkit-scrollbar-track {
+  background: #e7e0f8;
+  border-radius: 18px;
+}
+
+.dark .scroll-style-1::-webkit-scrollbar-track {
+  background: #1f2133;
+}
+
+/* Scrollbar handle */
+.scroll-style-1::-webkit-scrollbar-thumb {
+  background: #8d6de0;
+  border-radius: 18px;
+}
+
+.dark .scroll-style-1::-webkit-scrollbar-thumb {
+  background: #474b66;
+}

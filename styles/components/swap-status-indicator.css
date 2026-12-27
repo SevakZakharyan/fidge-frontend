@@ -1,0 +1,501 @@
+/* Floating pill with the status of submitted swaps */
+
+.ssi-root {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1200;
+  font-family: Inter, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+@media (max-width: 640px) {
+  .ssi-root {
+    right: 12px;
+    /* Clear the mobile app-download bar / safe-area. */
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* ── Collapsed chip ── */
+.ssi-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 14px 0 10px;
+  border-radius: 9999px;
+  cursor: pointer;
+  border: 1px solid rgba(141, 109, 224, 0.28);
+  background: rgba(247, 245, 253, 0.96);
+  box-shadow: 0 6px 24px rgba(92, 47, 211, 0.18);
+  color: #333755;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
+}
+
+.ssi-chip:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 28px rgba(92, 47, 211, 0.24);
+}
+
+.dark .ssi-chip {
+  border-color: rgba(149, 120, 226, 0.32);
+  background: rgba(26, 28, 43, 0.96);
+  color: #ebebee;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+}
+
+.ssi-chip__label {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.ssi-chip__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  background: #5c2fd3;
+}
+
+.dark .ssi-chip__count {
+  background: #9578e2;
+}
+
+/* ── Chip icon: state-driven ── */
+.ssi-icon {
+  position: relative;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.ssi-icon__mark {
+  width: 22px;
+  height: 22px;
+}
+
+/* ── Expanded panel ── */
+.ssi-panel {
+  width: min(92vw, 360px);
+  border-radius: 16px;
+  border: 1px solid rgba(141, 109, 224, 0.22);
+  background: rgba(247, 245, 253, 0.98);
+  box-shadow: 0 12px 40px rgba(92, 47, 211, 0.2);
+  overflow: hidden;
+}
+
+.dark .ssi-panel {
+  border-color: rgba(255, 255, 255, 0.08);
+  background: rgba(20, 22, 35, 0.98);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+.ssi-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(141, 109, 224, 0.16);
+}
+
+.dark .ssi-panel__header {
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+.ssi-panel__title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #333755;
+}
+
+.dark .ssi-panel__title {
+  color: #ebebee;
+}
+
+.ssi-panel__header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ssi-textbtn {
+  font-size: 12px;
+  font-weight: 600;
+  color: #5c2fd3;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 8px;
+}
+
+.ssi-textbtn:hover {
+  background: rgba(92, 47, 211, 0.08);
+}
+
+.dark .ssi-textbtn {
+  color: #b7a3ee;
+}
+
+.dark .ssi-textbtn:hover {
+  background: rgba(149, 120, 226, 0.12);
+}
+
+.ssi-iconbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #6a5c93;
+}
+
+.ssi-iconbtn:hover {
+  background: rgba(92, 47, 211, 0.08);
+}
+
+.dark .ssi-iconbtn {
+  color: #a99fc9;
+}
+
+.ssi-panel__list {
+  max-height: 46vh;
+  overflow-y: auto;
+  padding: 6px;
+}
+
+/* ── Swap row ── */
+.ssi-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.ssi-row + .ssi-row {
+  border-top: 1px solid rgba(141, 109, 224, 0.12);
+}
+
+.dark .ssi-row + .ssi-row {
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+.ssi-row__status {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ssi-row__body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.ssi-row__pair {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333755;
+}
+
+.dark .ssi-row__pair {
+  color: #ebebee;
+}
+
+.ssi-row__logo {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  object-fit: cover;
+  flex: 0 0 auto;
+}
+
+.ssi-row__arrow {
+  color: #8563de;
+  flex: 0 0 auto;
+}
+
+.ssi-row__amount {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 84px;
+}
+
+.ssi-row__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 3px;
+  font-size: 11px;
+  color: #6a5c93;
+}
+
+.dark .ssi-row__meta {
+  color: #9a9cb0;
+}
+
+.ssi-row__statuslabel {
+  font-weight: 600;
+}
+
+.ssi-row__statuslabel--pending {
+  color: #5c2fd3;
+}
+.ssi-row__statuslabel--success {
+  color: #287b3e;
+}
+.ssi-row__statuslabel--error {
+  color: #b22234;
+}
+
+.dark .ssi-row__statuslabel--pending {
+  color: #b7a3ee;
+}
+.dark .ssi-row__statuslabel--success {
+  color: #37a757;
+}
+.dark .ssi-row__statuslabel--error {
+  color: #e3425d;
+}
+
+.ssi-row__link {
+  color: #5c2fd3;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ssi-row__link:hover {
+  text-decoration: underline;
+}
+
+.dark .ssi-row__link {
+  color: #b7a3ee;
+}
+
+.ssi-row__dismiss {
+  flex: 0 0 auto;
+  align-self: flex-start;
+}
+
+.ssi-reassure {
+  padding: 10px 14px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #6a5c93;
+  border-top: 1px solid rgba(141, 109, 224, 0.14);
+  background: rgba(92, 47, 211, 0.03);
+}
+
+.dark .ssi-reassure {
+  color: #9a9cb0;
+  border-color: rgba(255, 255, 255, 0.05);
+  background: rgba(149, 120, 226, 0.05);
+}
+
+/* Brief celebratory pulse when a swap completes. */
+.ssi-icon--success .ssi-icon__mark {
+  animation: ssi-pop 0.5s ease-out;
+}
+
+/* ── Animated Fidge-logo loader (PILL_LOADING_VARIANT === 'logo') — "cross-swap" ──
+   The Fidge mark IS two arrows; each half slides to the centre, crosses over to take the other's
+   resting position (a literal swap), holds, then swaps back. The translate targets are the
+   centre-to-centre offset of the two arrow halves. Light uses the brand gradient baked into the
+   SVG; dark flips the fill to a clean white. */
+.ssi-logoloader {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.ssi-logoloader::after {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(92, 47, 211, 0.26), rgba(92, 47, 211, 0) 70%);
+  z-index: -1;
+  animation: ssi-glow 2.4s ease-in-out infinite;
+}
+
+.dark .ssi-logoloader::after {
+  background: radial-gradient(circle, rgba(149, 120, 226, 0.4), rgba(149, 120, 226, 0) 70%);
+}
+
+.ssi-logoloader__svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.ssi-logoloader__arrow {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.ssi-logoloader__arrow--tr {
+  animation: ssi-logo-cross-tr 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+.ssi-logoloader__arrow--bl {
+  animation: ssi-logo-cross-bl 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+/* Dark theme: swap the brand gradient for a clean white mark (CSS wins over the fill attr). */
+.dark .ssi-logoloader__arrow path {
+  fill: #fff;
+}
+
+/* ── Attention-grabbing entrance (a brand-new swap first appears) ──
+   Slide up into the resting bottom-right position + a brief glow pulse, then settle. */
+.ssi-chip--enter {
+  animation:
+    ssi-enter-slide 0.55s cubic-bezier(0.22, 1, 0.36, 1) both,
+    ssi-enter-glow 1.5s ease-in-out 1;
+}
+
+.dark .ssi-chip--enter {
+  animation:
+    ssi-enter-slide 0.55s cubic-bezier(0.22, 1, 0.36, 1) both,
+    ssi-enter-glow-dark 1.5s ease-in-out 1;
+}
+
+@keyframes ssi-glow {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+@keyframes ssi-pop {
+  0% {
+    transform: scale(0.6);
+  }
+  60% {
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* TR half travels down-left onto BL's resting spot, then back. */
+@keyframes ssi-logo-cross-tr {
+  0% {
+    transform: translate(0, 0);
+  }
+  40% {
+    transform: translate(-10.6px, 12.7px);
+  }
+  55% {
+    transform: translate(-10.6px, 12.7px);
+  }
+  95%,
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+/* BL half travels up-right onto TR's resting spot, then back. */
+@keyframes ssi-logo-cross-bl {
+  0% {
+    transform: translate(0, 0);
+  }
+  40% {
+    transform: translate(10.6px, -12.7px);
+  }
+  55% {
+    transform: translate(10.6px, -12.7px);
+  }
+  95%,
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes ssi-enter-slide {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.9);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(-3px) scale(1.05);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ssi-enter-glow {
+  0% {
+    box-shadow: 0 6px 24px rgba(92, 47, 211, 0.18);
+  }
+  35% {
+    box-shadow:
+      0 10px 34px rgba(92, 47, 211, 0.55),
+      0 0 0 4px rgba(141, 109, 224, 0.28);
+  }
+  100% {
+    box-shadow: 0 6px 24px rgba(92, 47, 211, 0.18);
+  }
+}
+
+@keyframes ssi-enter-glow-dark {
+  0% {
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+  }
+  35% {
+    box-shadow:
+      0 10px 34px rgba(92, 47, 211, 0.6),
+      0 0 0 4px rgba(149, 120, 226, 0.35);
+  }
+  100% {
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ssi-icon--success .ssi-icon__mark,
+  .ssi-logoloader::after,
+  .ssi-logoloader__arrow,
+  .ssi-chip--enter {
+    animation: none;
+  }
+}

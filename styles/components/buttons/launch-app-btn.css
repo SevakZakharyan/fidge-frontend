@@ -1,0 +1,72 @@
+.launch-app-btn {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  width: fit-content;
+  height: auto;
+  min-height: 48px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background-color: #5c2fd3;
+  box-shadow: 0 2px 4px 0 #00000040;
+}
+
+.launch-app-btn:hover {
+  background-color: #371c7f;
+  transition: background-color 0.3s ease;
+}
+
+.launch-app-btn-label {
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #ffffff;
+  min-width: 0;
+  max-width: 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.launch-app-btn-icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  background-image: url("/icons/launch-app-rocket.svg");
+  transition: background-image 0.3s ease-in-out;
+}
+
+.launch-app-btn:hover .launch-app-btn-icon {
+  background-image: url("/icons/launched-app-rocket.svg");
+}
+
+@media (max-width: 1024px) {
+  .dark .launch-app-btn-mobile-h {
+    background: #6c44d73d;
+  }
+
+  .launch-app-btn-mobile-h {
+    background-color: #5c2fd326;
+    height: auto;
+    min-height: 36px;
+    max-width: min(46vw, 11.5rem);
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .launch-app-btn-label-mobile-h {
+    font-size: 13px;
+    line-height: 1.2;
+    color: #5c2fd3;
+    white-space: normal;
+    hyphens: auto;
+  }
+
+  .dark .launch-app-btn-label-mobile-h {
+    color: #f7f5fd;
+  }
+}

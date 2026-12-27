@@ -1,0 +1,45 @@
+.wallet-btn {
+  display: flex;
+  height: 44px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  background: rgba(92, 47, 211, 0.15);
+}
+
+.dark .wallet-btn {
+  background: linear-gradient(90deg, rgba(149, 120, 226, 0.16) 0%, rgba(108, 68, 215, 0.24) 100%);
+}
+
+.wallet-icon-container svg path {
+  fill: #5c2fd3;
+}
+
+.dark .wallet-icon-container svg path {
+  fill: #f7f5fd;
+}
+
+.wallet-btn-txt {
+  color: #5c2fd3;
+  text-align: center;
+  font-feature-settings:
+    "salt" on,
+    "liga" off;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px; /* 150% */
+}
+
+.dark .wallet-btn-txt {
+  color: #f7f5fd;
+}
+
+.dark .wallet-btn:hover {
+  background: linear-gradient(90deg, rgba(149, 120, 226, 0.24) 0%, rgba(108, 68, 215, 0.32) 100%);
+}
+
+.wallet-btn:hover {
+  background: rgba(92, 47, 211, 0.2);
+}

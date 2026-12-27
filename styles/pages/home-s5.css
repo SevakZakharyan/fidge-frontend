@@ -1,0 +1,44 @@
+.hs5-gradient-1 {
+  background: rgb(152, 69, 232);
+  background: linear-gradient(89.97deg, #33d2ff -1.79%, #33d2ff 44.31%, #8e80f3 82.11%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-feature-settings:
+    "salt" on,
+    "liga" off;
+  font-style: normal;
+  font-weight: 500;
+}
+
+.hs5-gradient-2 {
+  background: linear-gradient(89.97deg, #9845e8 -1.79%, #33d2ff 44.31%, #8e80f3 82.11%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-feature-settings:
+    "salt" on,
+    "liga" off;
+  font-style: normal;
+  font-weight: 500;
+}
+
+.hs5-f-container {
+  background: #9d82e51a;
+  border: 1px solid #8d6de026;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+@media (min-width: 1024px) {
+  .hs5-f-container {
+    height: 718px;
+    max-height: 718px;
+  }
+}
+
+.dark .hs5-f-container {
+  background: #ffffff0d;
+  border: 1px solid #ffffff1a;
+}

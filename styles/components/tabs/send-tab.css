@@ -1,0 +1,257 @@
+.send-tab {
+  display: flex;
+  padding: 16px;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  border-radius: 12px;
+  border: 1px solid #ebebee;
+  background: #efeafb;
+}
+
+.dark .send-tab {
+  border: 1px solid #1a1c2b;
+  background: rgba(247, 245, 253, 0.04);
+}
+
+.st-amount-inf {
+  display: flex;
+
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+  width: 100%;
+  padding-bottom: 40px;
+}
+
+.st-sending-txt {
+  color: #707388;
+  text-align: center;
+  font-family: Inter;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px; /* 133.333% */
+}
+
+.dark .st-sending-txt {
+  color: #cec1f2;
+}
+
+.st-send-amount {
+  display: flex;
+  color: #858799;
+
+  text-align: center;
+  font-family: Inter;
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%; /* 96px */
+  width: 100%;
+  justify-content: center;
+}
+
+.dark .st-send-amount {
+  color: #5c5f77;
+}
+
+.sel-token-btn-s {
+  border-top: 2px solid #ded5f6;
+  padding-top: 10px;
+  margin-top: 10px;
+}
+
+.dark .sel-token-btn-s {
+  border-top: 2px solid #f7f5fd0a;
+}
+
+.st-pct-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.st-pct-btn {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid #ded5f6;
+  background: rgba(255, 255, 255, 0.65);
+  color: #5c2fd3;
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.st-pct-btn:hover {
+  background: rgba(92, 47, 211, 0.12);
+  border-color: #5c2fd3;
+}
+
+.dark .st-pct-btn {
+  border-color: rgba(164, 141, 231, 0.35);
+  background: rgba(247, 245, 253, 0.06);
+  color: #c4b0f0;
+}
+
+.dark .st-pct-btn:hover {
+  background: rgba(149, 120, 226, 0.2);
+  border-color: #8d6de0;
+}
+
+.st-address-section {
+  display: flex;
+  padding: 16px;
+  align-items: flex-start;
+  gap: 12px;
+  align-self: stretch;
+  border-radius: 12px;
+  border: 1px solid #ebebee;
+  background: #efeafb;
+}
+
+.st-address-label {
+  flex-shrink: 0;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.st-address-section--invalid {
+  border-color: #c45c5c;
+}
+
+.st-address-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dark .st-address-section {
+  border: 1px solid #1a1c2b;
+  background: rgba(247, 245, 253, 0.04);
+}
+
+.st-address-inp {
+  font-size: 16px;
+  font-style: normal;
+  width: 100%;
+  height: 30px;
+  background-color: transparent;
+  color: #333755;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.dark .st-address-inp {
+  color: #f7f5fd;
+}
+
+.st-address-inp::placeholder {
+  color: #858799;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 24px */
+}
+
+.dark .st-address-inp::placeholder {
+  color: #474b66;
+}
+
+.st-address-inp:focus,
+.st-amount-inp:focus {
+  outline: none;
+  box-shadow: none;
+  border-color: transparent;
+}
+
+.st-address-inp--invalid {
+  color: #ea2e2e;
+}
+
+.dark .st-address-inp--invalid {
+  color: #ee4d3f;
+}
+
+.st-address-error {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  font-size: 12px;
+  line-height: 1.35;
+  color: #ea2e2e;
+}
+
+.dark .st-address-error {
+  color: #ee4d3f;
+}
+
+.st-amount-inp {
+  color: #333755;
+  text-align: center;
+  font-family: Inter;
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 150%;
+  background-color: transparent;
+
+  width: 100%;
+  transition: font-size 0.2s ease;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dark .st-amount-inp {
+  color: #efeafb;
+}
+
+.st-amount-inp::placeholder {
+  color: #858799;
+}
+
+.dark .st-amount-inp::placeholder {
+  color: #5c5f77;
+}
+
+.send-btn {
+  display: flex;
+  padding: 12px 24px;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  border-radius: 8px;
+  background: rgba(92, 47, 211, 0.15);
+  color: #5c2fd3;
+  text-align: center;
+  font-feature-settings:
+    "salt" on,
+    "liga" off;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px; /* 150% */
+}
+
+.dark .send-btn {
+  color: #f7f5fd;
+  background: linear-gradient(90deg, rgba(149, 120, 226, 0.16) 0%, rgba(108, 68, 215, 0.24) 100%);
+}

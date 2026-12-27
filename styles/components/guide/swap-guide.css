@@ -1,0 +1,548 @@
+/* ─── Guide root ─────────────────────────────────────────────────────────── */
+.guide-root {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  pointer-events: none;
+}
+
+/* ─── Backdrops ──────────────────────────────────────────────────────────── */
+.guide-backdrop,
+.guide-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: all;
+  cursor: default;
+}
+
+.guide-backdrop {
+  background: rgba(0, 0, 0, 0.58);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.guide-overlay {
+  background: transparent;
+}
+
+/* ─── Interactive zone panels (surround the spotlight, leave hole click-through) */
+.guide-zone {
+  position: fixed;
+  background: rgba(0, 0, 0, 0.55);
+  pointer-events: all;
+  cursor: default;
+  z-index: 9990;
+}
+
+/* ─── Spotlight ──────────────────────────────────────────────────────────── */
+.guide-spotlight {
+  position: fixed;
+  border-radius: 14px;
+  pointer-events: none;
+  z-index: 9991;
+  box-shadow:
+    0 0 0 9999px rgba(0, 0, 0, 0.55),
+    0 0 0 2px rgba(108, 68, 215, 0.55),
+    0 0 24px 6px rgba(108, 68, 215, 0.18);
+  transition:
+    top 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+    left 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+    width 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+    height 0.32s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Interactive spotlight: pulsing glow to signal "tap me" */
+.guide-spotlight--interactive {
+  animation: guide-pulse 2s ease-in-out infinite;
+}
+
+@keyframes guide-pulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 9999px rgba(0, 0, 0, 0.55),
+      0 0 0 2px rgba(108, 68, 215, 0.65),
+      0 0 20px 4px rgba(108, 68, 215, 0.2);
+  }
+  50% {
+    box-shadow:
+      0 0 0 9999px rgba(0, 0, 0, 0.55),
+      0 0 0 3px rgba(108, 68, 215, 0.9),
+      0 0 28px 8px rgba(108, 68, 215, 0.32);
+  }
+}
+
+/* ─── Tooltip card ───────────────────────────────────────────────────────── */
+.guide-tooltip {
+  position: fixed;
+  z-index: 9993;
+  pointer-events: all;
+  padding: 20px 20px 18px;
+  border-radius: 16px;
+  font-family: Inter, sans-serif;
+
+  /* Light */
+  background: rgba(250, 248, 255, 0.97);
+  border: 1px solid rgba(141, 109, 224, 0.28);
+  box-shadow:
+    0 8px 32px rgba(92, 47, 211, 0.13),
+    0 2px 8px rgba(92, 47, 211, 0.07);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+
+  animation: guide-appear 0.2s ease both;
+}
+
+.dark .guide-tooltip {
+  background: rgba(18, 20, 35, 0.97);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.55),
+    0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+@keyframes guide-appear {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* ─── Arrow ──────────────────────────────────────────────────────────────── */
+.guide-arrow {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: rgba(250, 248, 255, 0.97);
+  border: 1px solid rgba(141, 109, 224, 0.28);
+  pointer-events: none;
+}
+
+.dark .guide-arrow {
+  background: rgba(18, 20, 35, 0.97);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Arrow points UP — tooltip is below target */
+.guide-arrow--top {
+  top: -7px;
+  transform: translateX(-50%) rotate(45deg);
+  border-right: none;
+  border-bottom: none;
+}
+
+/* Arrow points DOWN — tooltip is above target */
+.guide-arrow--bottom {
+  bottom: -7px;
+  transform: translateX(-50%) rotate(45deg);
+  border-top: none;
+  border-left: none;
+}
+
+/* Arrow points LEFT — tooltip is to the right of target */
+.guide-arrow--left {
+  left: -7px;
+  transform: translateY(-50%) rotate(45deg);
+  border-top: none;
+  border-right: none;
+}
+
+/* Arrow points RIGHT — tooltip is to the left of target */
+.guide-arrow--right {
+  right: -7px;
+  transform: translateY(-50%) rotate(45deg);
+  border-bottom: none;
+  border-left: none;
+}
+
+/* ─── Progress dots ──────────────────────────────────────────────────────── */
+.guide-dots {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 14px;
+}
+
+.guide-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  background: #d6cbf4;
+  transition:
+    width 0.2s ease,
+    background 0.2s ease,
+    border-radius 0.2s ease;
+  flex-shrink: 0;
+}
+
+.dark .guide-dot {
+  background: #3a3d5e;
+}
+
+.guide-dot--active {
+  width: 18px;
+  border-radius: 3px;
+  background: #5c2fd3;
+}
+
+.dark .guide-dot--active {
+  background: #7c55f0;
+}
+
+.guide-dot:hover:not(.guide-dot--active) {
+  background: #a899e8;
+  transform: scale(1.2);
+}
+
+.guide-counter {
+  margin-left: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #9094a8;
+  letter-spacing: 0.02em;
+}
+
+.dark .guide-counter {
+  color: #5a5d7a;
+}
+
+/* ─── Text ───────────────────────────────────────────────────────────────── */
+.guide-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1c1f35;
+  line-height: 1.3;
+  margin: 0 0 8px;
+  letter-spacing: -0.01em;
+}
+
+.dark .guide-title {
+  color: #f5f2ff;
+}
+
+.guide-body {
+  font-size: 13px;
+  color: #5e6073;
+  line-height: 1.6;
+  margin: 0 0 18px;
+}
+
+.dark .guide-body {
+  color: #9b9cb5;
+}
+
+/* ─── Interaction hint ───────────────────────────────────────────────────── */
+.guide-hint {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #7c55f0;
+  margin: -6px 0 14px;
+  letter-spacing: 0.01em;
+}
+
+.dark .guide-hint {
+  color: #a07cf2;
+}
+
+.guide-hint-dot {
+  flex-shrink: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #5c2fd3;
+  animation: guide-hint-blink 1.2s ease-in-out infinite;
+}
+
+.dark .guide-hint-dot {
+  background: #7c55f0;
+}
+
+@keyframes guide-hint-blink {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(0.75);
+  }
+}
+
+/* ─── Actions ────────────────────────────────────────────────────────────── */
+.guide-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.guide-nav {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.guide-btn-skip {
+  font-size: 12px;
+  font-weight: 500;
+  color: #9094a8;
+  background: none;
+  border: none;
+  padding: 4px 0;
+  cursor: pointer;
+  transition: color 0.15s;
+  white-space: nowrap;
+}
+
+.guide-btn-skip:hover {
+  color: #5c5f77;
+}
+
+.dark .guide-btn-skip {
+  color: #4e5170;
+}
+
+.dark .guide-btn-skip:hover {
+  color: #7b7e99;
+}
+
+.guide-btn-back {
+  font-size: 13px;
+  font-weight: 500;
+  color: #5c2fd3;
+  background: rgba(92, 47, 211, 0.08);
+  border: none;
+  border-radius: 10px;
+  padding: 7px 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.guide-btn-back:hover {
+  background: rgba(92, 47, 211, 0.14);
+}
+
+.dark .guide-btn-back {
+  color: #bca8f5;
+  background: rgba(92, 47, 211, 0.14);
+}
+
+.dark .guide-btn-back:hover {
+  background: rgba(92, 47, 211, 0.24);
+}
+
+.guide-btn-next {
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  background: #5c2fd3;
+  border: none;
+  border-radius: 10px;
+  padding: 7px 18px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background 0.15s,
+    transform 0.1s;
+}
+
+.guide-btn-next:hover {
+  background: #6c44d7;
+}
+
+.guide-btn-next:active {
+  transform: scale(0.97);
+}
+
+.guide-btn-next:focus-visible {
+  outline: 2px solid #5c2fd3;
+  outline-offset: 2px;
+}
+
+/* ─── Token modal mini-guide banner ─────────────────────────────────────── */
+.tmg-banner {
+  margin: 0 0 12px;
+  padding: 14px 16px 12px;
+  border-radius: 12px;
+  font-family: Inter, sans-serif;
+  animation: guide-appear 0.22s ease both;
+
+  background: rgba(240, 235, 255, 0.9);
+  border: 1px solid rgba(141, 109, 224, 0.3);
+  box-shadow: 0 2px 12px rgba(92, 47, 211, 0.08);
+}
+
+.dark .tmg-banner {
+  background: rgba(30, 24, 54, 0.85);
+  border: 1px solid rgba(108, 68, 215, 0.25);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.tmg-dots {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.tmg-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #d6cbf4;
+  transition:
+    width 0.2s ease,
+    background 0.2s ease,
+    border-radius 0.2s ease;
+  display: inline-block;
+}
+
+.dark .tmg-dot {
+  background: #3a3d5e;
+}
+
+.tmg-dot--active {
+  width: 14px;
+  border-radius: 3px;
+  background: #5c2fd3;
+}
+
+.dark .tmg-dot--active {
+  background: #7c55f0;
+}
+
+.tmg-content {
+  margin-bottom: 8px;
+}
+
+.tmg-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1c1f35;
+  margin: 0 0 4px;
+}
+
+.dark .tmg-title {
+  color: #f0ecff;
+}
+
+.tmg-body {
+  font-size: 12px;
+  color: #5e6073;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.dark .tmg-body {
+  color: #9b9cb5;
+}
+
+.tmg-cue {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.tmg-cue-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #7c55f0;
+}
+
+.dark .tmg-cue-label {
+  color: #a07cf2;
+}
+
+.tmg-cue-arrow {
+  font-size: 13px;
+  animation: tmg-bounce 1s ease-in-out infinite;
+  display: inline-block;
+  color: #5c2fd3;
+}
+
+.dark .tmg-cue-arrow {
+  color: #7c55f0;
+}
+
+@keyframes tmg-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+.tmg-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.tmg-btn-next {
+  font-size: 12px;
+  font-weight: 600;
+  color: #5c2fd3;
+  background: rgba(92, 47, 211, 0.1);
+  border: none;
+  border-radius: 8px;
+  padding: 5px 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.tmg-btn-next:hover {
+  background: rgba(92, 47, 211, 0.18);
+}
+
+.dark .tmg-btn-next {
+  color: #bca8f5;
+  background: rgba(92, 47, 211, 0.15);
+}
+
+.dark .tmg-btn-next:hover {
+  background: rgba(92, 47, 211, 0.25);
+}
+
+.tmg-btn-got-it {
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  background: #5c2fd3;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.tmg-btn-got-it:hover {
+  background: #6c44d7;
+}
+
+/* ─── Mobile adjustments ─────────────────────────────────────────────────── */
+@media (max-width: 480px) {
+  .guide-tooltip {
+    width: calc(100vw - 32px) !important;
+    left: 16px !important;
+    right: auto !important;
+    bottom: 20px !important;
+    top: auto !important;
+  }
+
+  .guide-arrow {
+    display: none;
+  }
+}

@@ -1,0 +1,86 @@
+.embla__slide_home {
+  transition: opacity 0.3s ease-out;
+  will-change: opacity;
+}
+
+.carousel-bg-gradient {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  z-index: -99;
+  opacity: 0.25;
+}
+
+/* This new class defines the background gradient with 60% central color spread */
+.carousel-bg-gradient {
+  background: linear-gradient(
+    90deg,
+    rgba(239, 234, 251, 0) 0%,
+    /* 0% - fully transparent */ rgba(239, 234, 251, 0) 5%,
+    /* 5% - still fully transparent */ rgba(239, 234, 251, 0.1) 20%,
+    /* 20% - start of fade in (was 30%) */ rgba(191, 174, 233, 0.5) 30%,
+    /* 30% - full color starts earlier */ rgba(191, 174, 233, 0.5) 70%,
+    /* 70% - full color ends later */ rgba(239, 234, 251, 0.1) 80%,
+    /* 80% - start of fade out (was 70%) */ rgba(239, 234, 251, 0) 95%,
+    /* 95% - fully transparent */ rgba(239, 234, 251, 0) 100% /* 100% - fully transparent */
+  );
+}
+
+/* Dark mode gradient with 60% central color spread */
+.dark .carousel-bg-gradient {
+  background: linear-gradient(
+    90deg,
+    rgba(18, 9, 42, 0) 0%,
+    /* 0% - fully transparent */ rgba(18, 9, 42, 0) 5%,
+    /* 5% - still fully transparent */ rgba(17, 17, 22, 0.45) 20%,
+    /* 20% - start of fade in (was 30%) */ rgba(225, 0, 255, 0.07) 30%,
+    /* 30% - full color starts earlier */ rgba(225, 0, 255, 0.07) 70%,
+    /* 70% - full color ends later */ rgba(41, 32, 49, 0.24) 80%,
+    /* 80% - start of fade out (was 70%) */ rgba(18, 9, 42, 0) 95%,
+    /* 95% - fully transparent */ rgba(18, 9, 42, 0) 100% /* 100% - fully transparent */
+  );
+}
+
+@media (max-width: 1024px) {
+  .embla-chains {
+    --slide-size: 20%;
+  }
+}
+
+@media (max-width: 640px) {
+  .embla-chains {
+    --slide-size: 25%;
+  }
+  .carousel-bg-gradient {
+    background: linear-gradient(
+      90deg,
+      rgba(239, 234, 251, 0) 0%,
+      /* 0% - fully transparent */ rgba(239, 234, 251, 0.3) 10%,
+      /* 10% - earlier fade in for mobile */ rgba(191, 174, 233, 0.03) 20%,
+      /* 20% - stronger color earlier */ rgba(191, 174, 233, 0.04) 80%,
+      /* 80% - extend solid color area */ rgba(239, 234, 251, 0.15) 90%,
+      /* 90% - later fade out for mobile */ rgba(239, 234, 251, 0) 100%
+        /* 100% - fully transparent */
+    );
+    opacity: 0.4; /* Slightly higher opacity on mobile */
+  }
+
+  /* Dark mode mobile gradient */
+  .dark .carousel-bg-gradient {
+    background: linear-gradient(
+      90deg,
+      rgba(18, 9, 42, 0) 0%,
+      /* 0% - fully transparent */ rgba(17, 17, 22, 0.3) 10%,
+      /* 10% - earlier fade in */ rgba(225, 0, 255, 0.03) 20%,
+      /* 20% - stronger color earlier */ rgba(225, 0, 255, 0.04) 80%,
+      /* 80% - extend solid color area */ rgba(41, 32, 49, 0.15) 90%,
+      /* 90% - later fade out */ rgba(18, 9, 42, 0) 100% /* 100% - fully transparent */
+    );
+    opacity: 0.4; /* Slightly higher opacity on mobile */
+  }
+
+  .embla__slide_home {
+    transition: opacity 0.5s ease-out;
+  }
+}

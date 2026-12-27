@@ -1,0 +1,344 @@
+.cm-modal-overlay {
+  width: 100%;
+  position: absolute;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+
+  backdrop-filter: blur(8px);
+  z-index: 999;
+}
+
+.dark .cm-modal-overlay {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.cm-modal {
+  position: relative;
+  top: 100px;
+  display: flex;
+  width: 520px;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 12px;
+  box-shadow: 2px 4px 16px 0px #7d59dc0d;
+  border: 1px solid #8d6de026;
+  background-color: #f7f5fd99;
+
+  backdrop-filter: blur(50px);
+  height: fit-content;
+  max-height: 80vh;
+}
+
+.dark .cm-modal {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(26, 28, 43, 0.4);
+  box-shadow: 4px 8px 16px 0 rgba(10, 11, 17, 0.4);
+}
+
+/*
+ * Review sheet (ReviewTradeModal): the details block grew (flow card + USD lines + notice), so on
+ * short/mobile viewports it overflowed the bounded modal and pushed the Confirm button off-screen.
+ * Keep the modal a bounded flex column and let the details region scroll internally so the header
+ * and Confirm button always stay within the modal.
+ */
+.cm-modal--review {
+  max-width: 100%;
+  overflow: hidden; /* clip the internal scroll to the rounded corners */
+}
+
+.cm-modal--review .modal-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0; /* allow the flex child to shrink so overflow-y can scroll */
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.cm-title-s {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cm-title {
+  color: #333755;
+  font-feature-settings:
+    "salt" on,
+    "liga" off;
+  font-family: Inter;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.dark .cm-title {
+  color: #ecf1f0;
+}
+
+.cm-main-s {
+  display: flex;
+  border-radius: 42px;
+  border: 1px solid #c2c3cc;
+  background: #f7f5fd;
+  padding: 8px 12px;
+  align-items: center;
+  gap: 8px;
+  align-self: stretch;
+}
+
+.dark .cm-main-s {
+  border: 1px solid #333755;
+  background: #24273b;
+}
+
+.cm-search-s {
+  padding-top: 24px;
+}
+
+.cm-search {
+  background: transparent;
+  width: 100%;
+}
+
+/* Selected token row */
+.cm-selected-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 16px;
+}
+
+.cm-selected-label {
+  font-family: Inter;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #9b8ec4;
+}
+
+.dark .cm-selected-label {
+  color: #6b6e8e;
+}
+
+.cm-selected-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(141, 109, 224, 0.3);
+  background: rgba(141, 109, 224, 0.08);
+}
+
+.dark .cm-selected-row {
+  border-color: rgba(141, 109, 224, 0.2);
+  background: rgba(141, 109, 224, 0.07);
+}
+
+.cm-selected-check {
+  color: #7d59dc;
+}
+
+.dark .cm-selected-check {
+  color: #8d6de0;
+}
+
+.cm-selected-clear {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  color: #9b8ec4;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.cm-selected-clear:hover {
+  background: rgba(141, 109, 224, 0.15);
+  color: #7d59dc;
+}
+
+.dark .cm-selected-clear {
+  color: #6b6e8e;
+}
+
+.dark .cm-selected-clear:hover {
+  background: rgba(141, 109, 224, 0.18);
+  color: #a98cef;
+}
+
+.cm-assets-list {
+  height: 100%;
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  overflow: hidden;
+}
+
+.cm-favorites {
+  padding-bottom: 18px;
+  padding-top: 18px;
+  cursor: pointer;
+}
+
+.cm-symbol-txt {
+  color: #707388;
+  font-family: Inter;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.dark .cm-symbol-txt {
+  color: #858799;
+}
+
+.cm-name-txt {
+  color: #333755;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  word-break: break-all;
+}
+
+.dark .cm-name-txt {
+  color: #f7f5fd;
+}
+
+.cm-asset-li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  width: 100%;
+  align-items: center;
+  border-radius: 8px;
+  transition: background-color 0.1s ease-out;
+}
+
+.cm-asset-li:hover {
+  border-radius: 8px;
+  background-color: #ded5f699;
+  cursor: pointer;
+}
+
+.dark .cm-asset-li:hover {
+  background: rgba(41, 44, 68, 0.6);
+}
+
+.cm-asset-li--selected {
+  border-radius: 8px;
+  background-color: rgba(141, 109, 224, 0.1);
+}
+
+.dark .cm-asset-li--selected {
+  background: rgba(141, 109, 224, 0.08);
+}
+
+.cm-asset-li--selected:hover {
+  background-color: rgba(141, 109, 224, 0.16);
+}
+
+.dark .cm-asset-li--selected:hover {
+  background: rgba(141, 109, 224, 0.14);
+}
+
+.cm-assets-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.cm-assets-ul::-webkit-scrollbar {
+  width: 4px;
+  border-radius: 18px;
+}
+
+/* Scrollbar background */
+.cm-assets-ul::-webkit-scrollbar-track {
+  background: #e7e0f8;
+  border-radius: 18px;
+}
+
+.dark .cm-assets-ul::-webkit-scrollbar-track {
+  background: #1f2133;
+}
+
+/* Scrollbar handle */
+.cm-assets-ul::-webkit-scrollbar-thumb {
+  background: #8d6de0;
+  border-radius: 18px;
+}
+
+.dark .cm-assets-ul::-webkit-scrollbar-thumb {
+  background: #474b66;
+}
+
+.asset-platform-icon {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  border: 2px solid #f9f9fb;
+  border-radius: 20px;
+}
+
+.dark .asset-platform-icon {
+  border: 2px solid black;
+}
+
+@media (max-width: 1024px) {
+  .cm-assets-list {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0; /* Important for flex containers to enable children scrolling */
+    overflow: hidden; /* Hide overflow at this level */
+  }
+
+  /* Enable scrolling on the assets list itself */
+  .cm-assets-ul {
+    overflow-y: auto;
+    flex: 1; /* Take remaining space */
+    max-height: none; /* Remove fixed max-height */
+  }
+
+  /* Fill fixed-height bottom sheet; scroll lives inside .cm-assets-list / .cm-assets-ul */
+  .m-menu-bar-container > .cm-mobile-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    max-height: none;
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 640px) {
+  .cm-modal-overlay {
+    padding: 12px;
+  }
+
+  /*
+     * Small screens: drop the 100px desktop top offset, fill the width, and bound the height to the
+     * viewport minus the overlay padding (12px * 2) and the iOS safe-area insets (tested on the iOS
+     * Rabby in-app browser). The details region then scrolls inside the modal instead of the Confirm
+     * button escaping off-screen.
+     */
+  .cm-modal--review {
+    top: 0;
+    width: 100%;
+    max-width: 100%;
+    max-height: calc(100dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  }
+}
